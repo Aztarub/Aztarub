@@ -21,8 +21,7 @@
 
 ## 👨‍💻 About Me
 
-I am a **Mechanical Engineer from the National Autonomous
-University of Mexico (UNAM)**, with professional experience
+I am a **Mechanical Engineer**, with professional experience
 in mechanical design, product development, rotordynamic
 analysis, and quality engineering for industrial electric
 motors.
