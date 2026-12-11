@@ -155,8 +155,6 @@ simulation results, and technical conclusions.
 
 ---
 
-
-
 ## 🚀 Featured Engineering Projects
 
 Explore my engineering projects in aerospace systems,
@@ -170,7 +168,7 @@ documentation, methodology, and engineering results.
 <tr>
 <td width="50%" align="center" valign="top">
 <a href="projects/xitle-braking-system/">
-<img src="assets/projects/Logo tesis.png" width="100%" alt="Xitle Rocket Braking System">
+<img src="assets/projects/Logo tesis.png" width="220" height="220" alt="Xitle Rocket Braking System">
 </a>
 <h3>01. Xitle Rocket Braking System</h3>
 <p><strong>Aerospace Design | CFD | FEM | Structural Optimisation</strong></p>
@@ -179,9 +177,10 @@ documentation, methodology, and engineering results.
 <img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View Project">
 </a>
 </td>
+
 <td width="50%" align="center" valign="top">
 <a href="projects/xitle-rocket/">
-<img src="assets/projects/Parche_Misión.png" width="100%" alt="Xitle Rocket">
+<img src="assets/projects/Parche_Misión.png" width="220" height="220" alt="Xitle Rocket">
 </a>
 <h3>02. Xitle Rocket</h3>
 <p><strong>Aerospace Engineering | Rocket Systems | Mechanical Design</strong></p>
@@ -191,10 +190,11 @@ documentation, methodology, and engineering results.
 </a>
 </td>
 </tr>
+
 <tr>
 <td width="50%" align="center" valign="top">
 <a href="projects/insurgente-rocket/">
-<img src="assets/projects/Parche de Misión INSURGENTE SF.png" width="100%" alt="Insurgente Rocket">
+<img src="assets/projects/Parche de Misión INSURGENTE SF.png" width="220" height="220" alt="Insurgente Rocket">
 </a>
 <h3>03. Insurgente Rocket</h3>
 <p><strong>Aerospace Engineering | Rocket Development</strong></p>
@@ -203,9 +203,10 @@ documentation, methodology, and engineering results.
 <img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View Project">
 </a>
 </td>
+
 <td width="50%" align="center" valign="top">
 <a href="projects/komodo-rocket/">
-<img src="assets/projects/Emblema PU SF.png" width="100%" alt="Komodo Rocket">
+<img src="assets/projects/Emblema PU SF.png" width="220" height="220" alt="Komodo Rocket">
 </a>
 <h3>04. Komodo Rocket</h3>
 <p><strong>Aerospace Engineering | Rocket Development</strong></p>
@@ -215,10 +216,11 @@ documentation, methodology, and engineering results.
 </a>
 </td>
 </tr>
+
 <tr>
 <td width="50%" align="center" valign="top">
 <a href="projects/fsae-aerodynamics/">
-<img src="assets/projects/Logo SAE.png" width="100%" alt="FSAE Prototype Aerodynamic Elements">
+<img src="assets/projects/Logo SAE.png" width="220" height="220" alt="FSAE Prototype Aerodynamic Elements">
 </a>
 <h3>05. FSAE Prototype Aerodynamic Elements</h3>
 <p><strong>Automotive Engineering | Aerodynamics | Mechanical Design</strong></p>
@@ -227,11 +229,12 @@ documentation, methodology, and engineering results.
 <img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View Project">
 </a>
 </td>
+
 <td width="50%" align="center" valign="top">
 <a href="projects/adventures-recording-site/">
-<img src="assets/projects/Insignia Tecuanes.com_ Diario digital.png" width="100%" alt="Adventures Recording Site">
+<img src="assets/projects/Insignia Tecuanes.com_ Diario digital.png" width="220" height="220" alt="Tecuanes.com">
 </a>
-<h3>06. Tecuenes.com</h3>
+<h3>06. Tecuanes.com</h3>
 <p><strong>Web Development | HTML | CSS | JavaScript</strong></p>
 <p>Development of a web platform for documenting, organising, and presenting travel experiences and adventure records through an interactive interface.</p>
 <a href="projects/adventures-recording-site/">
@@ -239,10 +242,11 @@ documentation, methodology, and engineering results.
 </a>
 </td>
 </tr>
+
 <tr>
-<td width="50%" align="center" valign="top">
+<td width="100%" colspan="2" align="center" valign="top">
 <a href="projects/electric-motor-rotordynamics/">
-<img src="assets/projects/Insignia de Rotodinámica Industrial.png" width="100%" alt="Rotodynamic Analysis of Electrical Motors">
+<img src="assets/projects/Insignia de Rotodinámica Industrial.png" width="220" height="220" alt="Rotodynamic Analysis of Electrical Motors">
 </a>
 <h3>07. Rotodynamic Analysis of Electrical Motors</h3>
 <p><strong>Rotordynamics | Mechanical Vibrations | Critical Speed Analysis</strong></p>
@@ -250,133 +254,7 @@ documentation, methodology, and engineering results.
 <a href="projects/electric-motor-rotordynamics/">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View Project">
 </a>
-
+</td>
 </tr>
 </table>
 
-
-
-# 💼 Professional Engineering Background
-
-### Mechanical Design Engineer — WEG Mexico
-
-Mechanical design and product development
-for medium- and high-voltage induction motors.
-
-- Mechanical Component and Shaft Design
-- Rotordynamic Analysis
-- Bearing Selection
-- CAD Modelling and Manufacturing Drawings
-- Structural and Vibration Evaluations
-- Engineering Changes and BOM Management
-- International Engineering Collaboration
-
-### OEM Quality Engineering — WEG Mexico
-
-Technical investigations and engineering
-validation for industrial electric motors.
-
-- Root Cause Analysis
-- 8D and Six Sigma Methodologies
-- Engineering Validation
-- Product Reliability
-- Mechanical Failure Investigations
-- Cross-functional Problem Solving
-
-### Mechanical Sustaining Engineering — Chamberlain Group
-
-Mechanical component development
-and manufacturing optimisation.
-
-- Value Engineering
-- Mechanical Design Improvements
-- Manufacturing Feasibility
-- Cost Reduction
-- Supplier Collaboration
-- Product Quality Improvement
-
----
-
-# 🎓 Education & Technical Development
-
-**National Autonomous University of Mexico (UNAM)**
-
-Bachelor of Engineering in Mechanical Engineering
-
-### Technical Training
-
-- ANSYS Mechanical — Linear Analysis
-- ANSYS Fluent — Introduction
-- ANSYS Mechanical — Nonlinear Analysis (In Progress)
-- Harvard CS50 — Introduction to Computer Science
-- Lean Six Sigma Yellow Belt
-- Microsoft Power BI
-
----
-
-# 📋 Engineering Project Documentation
-
-My projects follow a structured
-engineering methodology:
-
-1. Problem & Opportunity Identification
-2. Requirements & Success Criteria
-3. Research & Concept Development
-4. Solution Architecture & Planning
-5. Development & Implementation
-6. Testing, Verification & Refinement
-7. Documentation & Delivery
-
-The objective is to document the
-engineering reasoning, methodology,
-results, and limitations behind
-each technical project.
-
----
-
-# 📊 GitHub Analytics
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Aztarub&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Aztarub&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-<!--
-# 🌐 Professional Interests
-
-- Mechanical Product Development
-- Aerospace Engineering
-- Structural and Dynamic Analysis
-- Computational Engineering
-- Multiphysics Simulation
-- Structural Optimisation
-- Rotating Machinery and Energy Systems
-- Automotive Engineering
-- Research and Development (R&D)
--->
-
-## 📬 Contact
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-Aztarub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aztarub)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Isaac%20Aztatzi%20Rubio-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/isaac-aztatzi-rubio-48a6551b0/)
-
-
-</div>
-
----
-
-<div align="center">
-
-*"Engineering is the application of scientific
-knowledge to solve real-world problems."*
-
-**Mechanical Engineering | Design | Simulation | Innovation**
-
-</div>
