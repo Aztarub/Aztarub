@@ -6,311 +6,331 @@
 
 <div align="center">
 
-# Hi, I'm Isaac Aztatzi Rubio 👋
+  <h1>Isaac Aztatzi Rubio 👋</h1>
 
-### Mechanical Engineer | Mechanical Design | Product Development
+  <h2>Mechanical Engineering Portfolio</h2>
 
-**CAD • FEA • CFD • Rotordynamics • Engineering Programming**
+  <p>
+    <strong>
+      Mechanical Design | Product Development |
+      Computational Engineering
+    </strong>
+  </p>
 
-[![Portfolio](https://img.shields.io/badge/Engineering-Portfolio-245A81?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aztarub/Mechanical-Engineering-Portfolio)
-[![GitHub](https://img.shields.io/badge/GitHub-Aztarub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aztarub)
+  <p>
+    A collection of engineering projects focused on
+    mechanical design, numerical simulation,
+    aerospace systems, and software development.
+  </p>
+
+  <br>
+
+  <p>
+    <img src="https://img.shields.io/badge/MECHANICAL_DESIGN-1E3A5F?style=flat-square" alt="Mechanical Design">
+    <img src="https://img.shields.io/badge/FEA_%26_CFD-245A81?style=flat-square" alt="FEA and CFD">
+    <img src="https://img.shields.io/badge/AEROSPACE-315F72?style=flat-square" alt="Aerospace">
+    <img src="https://img.shields.io/badge/ROTORDYNAMICS-34495E?style=flat-square" alt="Rotordynamics">
+    <img src="https://img.shields.io/badge/PROGRAMMING-3B536A?style=flat-square" alt="Programming">
+  </p>
+
+  <br>
+
+  <a href="https://github.com/Aztarub">
+    <img src="https://img.shields.io/badge/GitHub_Profile-21262D?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile">
+  </a>
 
 </div>
+
+<br>
 
 ---
 
 ## 👨‍💻 About Me
 
-I am a **Mechanical Engineer**, with professional experience
-in mechanical design, product development, rotordynamic
-analysis, and quality engineering for industrial electric
-motors.
+I am a **Mechanical Engineer** with experience in
+mechanical design, product development, structural
+analysis, computational fluid dynamics, rotordynamics,
+and quality engineering.
 
-My engineering background includes the design and
-development of mechanical components for medium- and
-high-voltage induction motors, structural and dynamic
-evaluations, engineering validation, and multidisciplinary
-technical projects.
+My background combines industrial engineering
+experience with academic research in aerospace
+mechanical systems.
 
-I have experience collaborating with international
-engineering teams, manufacturing departments, and
-specialised suppliers to develop mechanical solutions
-and improve product reliability.
+I have participated in the mechanical development
+of industrial rotating machinery and the design
+of aerospace structures and mechanisms.
 
-My main interests include:
+My technical interests include:
 
-- ⚙️ Mechanical Design and Product Development
-- 📐 Finite Element Analysis (FEA)
+- ⚙️ Mechanical Design & Product Development
+- 🚀 Aerospace Systems & Aerostructures
 - 🌊 Computational Fluid Dynamics (CFD)
-- 🔄 Rotordynamics and Mechanical Vibrations
-- 🏭 Manufacturing Engineering and Design Optimisation
-- 💻 Scientific Programming and Numerical Methods
-- 🚀 Aerospace, Automotive and Energy Technologies
+- 📐 Finite Element Analysis (FEA)
+- 🔗 Coupled CFD–FEA Engineering Analysis
+- 🧩 Structural Optimisation & Lightweight Design
+- 🔄 Rotordynamics & Mechanical Vibrations
+- 💻 Numerical Simulation & Engineering Programming
+- 🏭 Manufacturing & Engineering Validation
 
-**This GitHub portfolio is dedicated to documenting
-engineering projects, technical studies, numerical
-simulations, and programming applications.**
+This portfolio documents engineering projects,
+numerical methodologies, design decisions,
+simulation results, and technical conclusions.
 
 ---
 
-## 🛠️ Engineering Skills & Technologies
+# 🛠️ Engineering Skills & Technologies
 
-### Mechanical Design & CAD
+## Mechanical Design & Product Development
 
 ![CATIA](https://img.shields.io/badge/CATIA-005386?style=flat-square)
 ![Creo](https://img.shields.io/badge/PTC_Creo-0072CE?style=flat-square)
 ![SolidWorks](https://img.shields.io/badge/SolidWorks-CB333B?style=flat-square)
-![AutoCAD](https://img.shields.io/badge/AutoCAD-E51050?style=flat-square)
+![CAD](https://img.shields.io/badge/CAD-566573?style=flat-square)
 
+- Mechanical Component Design
 - 3D CAD Modelling and Mechanical Assemblies
-- Engineering Drawings and GD&T (ASME Y14.5)
+- Engineering Drawings and GD&T
 - Design for Manufacturing (DFM)
-- Material Selection and Mechanical Design
-- Engineering Change Management and BOM
+- Material Selection
+- Mechanical Mechanism Design
+- Engineering Change Management
+- Product Development and Validation
 
-### Engineering Simulation & Analysis
+## Aerospace Engineering & Flight Mechanics
+
+- Aerospace Structural Design
+- Aerostructures and Subsystem Integration
+- Flight Dynamics Simulation
+- Aerodynamic Drag Evaluation
+- Aerodynamic Braking Systems
+- Deployable Mechanical Mechanisms
+- Multidisciplinary Engineering Design
+- Concept Selection and Decision Matrices
+
+## Engineering Simulation & Multiphysics
 
 ![ANSYS](https://img.shields.io/badge/ANSYS-FFB71B?style=flat-square&logoColor=black)
 ![FEA](https://img.shields.io/badge/FEA-245A81?style=flat-square)
 ![CFD](https://img.shields.io/badge/CFD-008CBA?style=flat-square)
-![Rotordynamics](https://img.shields.io/badge/Rotordynamics-566573?style=flat-square)
+![Optimization](https://img.shields.io/badge/Structural_Optimization-007F73?style=flat-square)
 
-- Structural and Modal Analysis
-- Linear and Nonlinear Mechanical Analysis
-- Computational Fluid Dynamics
-- Thermal and Vibration Analysis
-- Critical Speed Analysis and Campbell Diagrams
-- Bearing Selection and Dynamic Behaviour
+- Finite Element Analysis (FEA/FEM)
+- Computational Fluid Dynamics (CFD)
+- Structural Stress and Deformation Analysis
+- Modal and Vibration Analysis
+- Linear and Nonlinear Analysis
+- Aerodynamic Load Evaluation
+- CFD-to-FEA Load Transfer
+- Structural Optimization
+- Compliance Minimisation
+- Mass Reduction and Lightweight Design
 
-### Programming & Technical Computing
+## Rotordynamics & Mechanical Vibrations
+
+- Shaft Design and Rotordynamic Analysis
+- Critical Speed Calculations
+- Natural Frequencies and Vibration Modes
+- Campbell Diagrams
+- Resonance Mitigation
+- Bearing Selection and Specification
+- Bearing Stiffness and Damping
+
+## Programming & Numerical Methods
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![MATLAB](https://img.shields.io/badge/MATLAB-ED8B00?style=flat-square)
 ![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square)
 
-- Python for Engineering Applications
-- MATLAB for Numerical Analysis
-- C Programming Fundamentals
-- Numerical Methods and Data Processing
-- Engineering Calculation Automation
-
----
-
-# 🚀 Featured Engineering Projects
-
-This section will showcase engineering projects
-as they are completed and documented.
-
-Each project will include its engineering
-objectives, theoretical background, numerical
-methodology, results, and technical conclusions.
-
-<!-- ====================================== -->
-<!-- PROJECT 01                            -->
-<!-- ====================================== -->
-
-<table>
-<tr>
-<td width="100%" align="center">
-
-### 01. Structural Finite Element Analysis
-
-**Mechanical Design | ANSYS Mechanical | FEA**
-
-A structural engineering project focused on
-evaluating mechanical stresses, deformations,
-boundary conditions, and mesh convergence.
-
-**Planned technical scope:**
-
-- Mechanical component design
-- Material properties and load cases
-- Finite element modelling
-- Mesh convergence study
-- Stress and deformation assessment
-- Analytical verification
-
-![Status](https://img.shields.io/badge/STATUS-PLANNED-777777?style=for-the-badge)
-
-</td>
-</tr>
-</table>
-
-<!-- ====================================== -->
-<!-- PROJECT 02                            -->
-<!-- ====================================== -->
-
-<table>
-<tr>
-<td width="50%" align="center">
-
-### 02. Rotordynamic Analysis
-
-**Shaft Dynamics | MATLAB | Modal Analysis**
-
-Study of the dynamic behaviour of rotating
-shafts, including critical speeds, natural
-frequencies, vibration modes, and Campbell
-diagrams.
-
-**Planned topics:**
-
-- Rotor modelling
-- Critical speed calculations
-- Modal analysis
-- Bearing stiffness and damping
-- Campbell diagram interpretation
-
-![Status](https://img.shields.io/badge/STATUS-PLANNED-777777?style=for-the-badge)
-
-</td>
-
-<td width="50%" align="center">
-
-### 03. Computational Fluid Dynamics
-
-**ANSYS Fluent | CFD | Fluid Mechanics**
-
-Numerical evaluation of internal fluid flow,
-velocity distribution, pressure losses,
-and fluid behaviour under specified
-boundary conditions.
-
-**Planned topics:**
-
-- Geometry preparation
-- Mesh generation
-- Boundary conditions
-- Velocity and pressure fields
-- Comparison with analytical models
-
-![Status](https://img.shields.io/badge/STATUS-PLANNED-777777?style=for-the-badge)
-
-</td>
-</tr>
-</table>
-
-<!-- ====================================== -->
-<!-- PROJECT 04                            -->
-<!-- ====================================== -->
-
-<table>
-<tr>
-<td width="100%" align="center">
-
-### 04. Engineering Programming & Numerical Tools
-
-**Python | MATLAB | C | Numerical Methods**
-
-Development of computational tools to
-support mechanical engineering calculations,
-data processing, and numerical simulations.
-
-**Planned applications:**
-
-- Engineering calculation scripts
-- Numerical methods implementation
-- Data analysis and visualisation
-- Simulation postprocessing
-- Engineering workflow automation
-
-![Status](https://img.shields.io/badge/STATUS-PLANNED-777777?style=for-the-badge)
-
-</td>
-</tr>
-</table>
+- Python
+- MATLAB
+- C Programming
+- SQL
+- Numerical Simulation
+- Engineering Calculation Tools
+- Data Processing and Postprocessing
 
 ---
 
-## 📚 Engineering Background
 
-### Mechanical Design Engineering — WEG Mexico
 
-Experience in mechanical design and product
-development for medium- and high-voltage
-industrial electric motors.
+## 🚀 Featured Engineering Projects
 
-**Technical areas:**
+Explore my engineering projects in aerospace systems,
+mechanical design, computational simulation, software
+development, and industrial problem-solving.
 
-- Mechanical component and shaft design
-- Rotordynamic analysis
-- Bearing selection and specification
-- Structural and vibration assessments
-- Engineering drawings and GD&T
-- Product configuration and engineering changes
-- Technical collaboration with international teams
+Click on a project thumbnail to explore its technical
+documentation, methodology, and engineering results.
 
-### Product Quality & Engineering Validation — WEG Mexico
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="projects/xitle-braking-system/">
+<img src="assets/projects/Logo tesis.png" width="100%" alt="Xitle Rocket Braking System">
+</a>
+<h3>01. Xitle Rocket Braking System</h3>
+<p><strong>Aerospace Design | CFD | FEM | Structural Optimisation</strong></p>
+<p>Mechanical design and structural optimisation of a deployable aerodynamic braking system, integrating flight dynamics simulation, CFD analysis, and structural verification.</p>
+<a href="projects/xitle-braking-system/">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View Project">
+</a>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="projects/xitle-rocket/">
+<img src="assets/projects/Parche_Misión.png" width="100%" alt="Xitle Rocket">
+</a>
+<h3>02. Xitle Rocket</h3>
+<p><strong>Aerospace Engineering | Rocket Systems | Mechanical Design</strong></p>
+<p>Engineering development of the Xitle high-power rocket, designed for a 9,000 m altitude capability and a 4 kg CubeSat 3U-format payload.</p>
+<a href="projects/xitle-rocket/">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View Project">
+</a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="projects/insurgente-rocket/">
+<img src="assets/projects/Parche de Misión INSURGENTE SF.png" width="100%" alt="Insurgente Rocket">
+</a>
+<h3>03. Insurgente Rocket</h3>
+<p><strong>Aerospace Engineering | Rocket Development</strong></p>
+<p>Engineering project focused on the development of an experimental rocket, including aerospace system design and technical evaluation.</p>
+<a href="projects/insurgente-rocket/">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View Project">
+</a>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="projects/komodo-rocket/">
+<img src="assets/projects/Emblema PU SF.png" width="100%" alt="Komodo Rocket">
+</a>
+<h3>04. Komodo Rocket</h3>
+<p><strong>Aerospace Engineering | Rocket Development</strong></p>
+<p>Experimental rocketry project involving mechanical engineering applications and multidisciplinary aerospace development.</p>
+<a href="projects/komodo-rocket/">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View Project">
+</a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="projects/fsae-aerodynamics/">
+<img src="assets/projects/Logo SAE.png" width="100%" alt="FSAE Prototype Aerodynamic Elements">
+</a>
+<h3>05. FSAE Prototype Aerodynamic Elements</h3>
+<p><strong>Automotive Engineering | Aerodynamics | Mechanical Design</strong></p>
+<p>Development of aerodynamic elements for a Formula SAE prototype, focusing on mechanical design and vehicle aerodynamics.</p>
+<a href="projects/fsae-aerodynamics/">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View Project">
+</a>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="projects/adventures-recording-site/">
+<img src="assets/projects/Insignia Tecuanes.com_ Diario digital.png" width="100%" alt="Adventures Recording Site">
+</a>
+<h3>06. Tecuenes.com</h3>
+<p><strong>Web Development | HTML | CSS | JavaScript</strong></p>
+<p>Development of a web platform for documenting, organising, and presenting travel experiences and adventure records through an interactive interface.</p>
+<a href="projects/adventures-recording-site/">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View Project">
+</a>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="projects/electric-motor-rotordynamics/">
+<img src="assets/projects/Insignia de Rotodinámica Industrial.png" width="100%" alt="Rotodynamic Analysis of Electrical Motors">
+</a>
+<h3>07. Rotodynamic Analysis of Electrical Motors</h3>
+<p><strong>Rotordynamics | Mechanical Vibrations | Critical Speed Analysis</strong></p>
+<p>Dynamic evaluation of electric motor rotors, including critical speed identification, natural frequencies, Campbell diagrams, and shaft dynamic behaviour.</p>
+<a href="projects/electric-motor-rotordynamics/">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View Project">
+</a>
 
-Experience in engineering investigations,
-product validation, and resolution of
-mechanical and electrical equipment issues.
+</tr>
+</table>
 
-**Technical areas:**
 
-- Root Cause Analysis (RCA)
-- 8D Problem Solving
-- Six Sigma Methodologies
+
+# 💼 Professional Engineering Background
+
+### Mechanical Design Engineer — WEG Mexico
+
+Mechanical design and product development
+for medium- and high-voltage induction motors.
+
+- Mechanical Component and Shaft Design
+- Rotordynamic Analysis
+- Bearing Selection
+- CAD Modelling and Manufacturing Drawings
+- Structural and Vibration Evaluations
+- Engineering Changes and BOM Management
+- International Engineering Collaboration
+
+### OEM Quality Engineering — WEG Mexico
+
+Technical investigations and engineering
+validation for industrial electric motors.
+
+- Root Cause Analysis
+- 8D and Six Sigma Methodologies
 - Engineering Validation
-- Reliability Improvement
-- Multidisciplinary Technical Investigations
+- Product Reliability
+- Mechanical Failure Investigations
+- Cross-functional Problem Solving
 
 ### Mechanical Sustaining Engineering — Chamberlain Group
 
-Experience in mechanical component
-optimisation, design improvements,
-manufacturing feasibility, and
-value engineering.
+Mechanical component development
+and manufacturing optimisation.
 
-- Mechanical product improvement
-- Plastic injection moulding
-- Sheet metal manufacturing
-- Supplier collaboration
-- Value engineering and cost reduction
+- Value Engineering
+- Mechanical Design Improvements
+- Manufacturing Feasibility
+- Cost Reduction
+- Supplier Collaboration
+- Product Quality Improvement
 
 ---
 
-## 🎓 Education & Professional Development
+# 🎓 Education & Technical Development
 
 **National Autonomous University of Mexico (UNAM)**
 
 Bachelor of Engineering in Mechanical Engineering
 
-**Technical training:**
+### Technical Training
 
 - ANSYS Mechanical — Linear Analysis
 - ANSYS Fluent — Introduction
 - ANSYS Mechanical — Nonlinear Analysis (In Progress)
 - Harvard CS50 — Introduction to Computer Science
-- Lean Six Sigma — Yellow Belt
+- Lean Six Sigma Yellow Belt
 - Microsoft Power BI
 
 ---
 
-## 📋 Engineering Project Methodology
+# 📋 Engineering Project Documentation
 
-My technical projects aim to follow a
-structured engineering workflow:
+My projects follow a structured
+engineering methodology:
 
-1. Problem Definition and Requirements
-2. Theoretical Background
-3. CAD Modelling and Geometry Preparation
-4. Material Properties and Assumptions
-5. Numerical Modelling
-6. Boundary Conditions
-7. Mesh Independence or Convergence Study
-8. Simulation Results
-9. Verification and Validation
-10. Engineering Conclusions
+1. Problem & Opportunity Identification
+2. Requirements & Success Criteria
+3. Research & Concept Development
+4. Solution Architecture & Planning
+5. Development & Implementation
+6. Testing, Verification & Refinement
+7. Documentation & Delivery
 
-The goal is to document not only the final
-results, but also the engineering reasoning
-behind each design and analysis.
+The objective is to document the
+engineering reasoning, methodology,
+results, and limitations behind
+each technical project.
 
 ---
 
-## 📊 GitHub Analytics
+# 📊 GitHub Analytics
 
 <div align="center">
 
@@ -321,21 +341,19 @@ behind each design and analysis.
 </div>
 
 ---
-
-## 🌐 Professional Interests
-
-I am interested in engineering opportunities
-involving:
+<!--
+# 🌐 Professional Interests
 
 - Mechanical Product Development
-- Research and Development (R&D)
+- Aerospace Engineering
 - Structural and Dynamic Analysis
 - Computational Engineering
+- Multiphysics Simulation
+- Structural Optimisation
 - Rotating Machinery and Energy Systems
-- Aerospace and Automotive Engineering
-- Engineering Simulation and Automation
-
----
+- Automotive Engineering
+- Research and Development (R&D)
+-->
 
 ## 📬 Contact
 
@@ -343,7 +361,8 @@ involving:
 
 [![GitHub](https://img.shields.io/badge/GitHub-Aztarub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aztarub)
 
-**LinkedIn:** Add professional profile URL here.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Isaac%20Aztatzi%20Rubio-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/isaac-aztatzi-rubio-48a6551b0/)
+
 
 </div>
 
