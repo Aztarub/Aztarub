@@ -8,7 +8,7 @@
 
   <h1>Isaac Aztatzi Rubio 👋</h1>
 
-  <h2>Mechanical Engineering Portfolio (in progress)</h2>
+  <h2>Mechanical Engineering Portfolio (in progress 🔨⛏️🪚)</h2>
 
   <p>
     <strong>
