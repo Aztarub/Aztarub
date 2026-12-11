@@ -81,80 +81,6 @@ numerical methodologies, design decisions,
 simulation results, and technical conclusions.
 
 ---
-
-# 🛠️ Engineering Skills & Technologies
-
-## Mechanical Design & Product Development
-
-![CATIA](https://img.shields.io/badge/CATIA-005386?style=flat-square)
-![Creo](https://img.shields.io/badge/PTC_Creo-0072CE?style=flat-square)
-![SolidWorks](https://img.shields.io/badge/SolidWorks-CB333B?style=flat-square)
-![CAD](https://img.shields.io/badge/CAD-566573?style=flat-square)
-
-- Mechanical Component Design
-- 3D CAD Modelling and Mechanical Assemblies
-- Engineering Drawings and GD&T
-- Design for Manufacturing (DFM)
-- Material Selection
-- Mechanical Mechanism Design
-- Engineering Change Management
-- Product Development and Validation
-
-## Aerospace Engineering & Flight Mechanics
-
-- Aerospace Structural Design
-- Aerostructures and Subsystem Integration
-- Flight Dynamics Simulation
-- Aerodynamic Drag Evaluation
-- Aerodynamic Braking Systems
-- Deployable Mechanical Mechanisms
-- Multidisciplinary Engineering Design
-- Concept Selection and Decision Matrices
-
-## Engineering Simulation & Multiphysics
-
-![ANSYS](https://img.shields.io/badge/ANSYS-FFB71B?style=flat-square&logoColor=black)
-![FEA](https://img.shields.io/badge/FEA-245A81?style=flat-square)
-![CFD](https://img.shields.io/badge/CFD-008CBA?style=flat-square)
-![Optimization](https://img.shields.io/badge/Structural_Optimization-007F73?style=flat-square)
-
-- Finite Element Analysis (FEA/FEM)
-- Computational Fluid Dynamics (CFD)
-- Structural Stress and Deformation Analysis
-- Modal and Vibration Analysis
-- Linear and Nonlinear Analysis
-- Aerodynamic Load Evaluation
-- CFD-to-FEA Load Transfer
-- Structural Optimization
-- Compliance Minimisation
-- Mass Reduction and Lightweight Design
-
-## Rotordynamics & Mechanical Vibrations
-
-- Shaft Design and Rotordynamic Analysis
-- Critical Speed Calculations
-- Natural Frequencies and Vibration Modes
-- Campbell Diagrams
-- Resonance Mitigation
-- Bearing Selection and Specification
-- Bearing Stiffness and Damping
-
-## Programming & Numerical Methods
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![MATLAB](https://img.shields.io/badge/MATLAB-ED8B00?style=flat-square)
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-
-- Python
-- MATLAB
-- C Programming
-- SQL
-- Numerical Simulation
-- Engineering Calculation Tools
-- Data Processing and Postprocessing
-
----
-
 ## 🚀 Featured Engineering Projects
 
 Explore my engineering projects in aerospace systems,
@@ -257,4 +183,80 @@ documentation, methodology, and engineering results.
 </td>
 </tr>
 </table>
+
+---
+
+
+# 🛠️ Engineering Skills & Technologies
+
+## Mechanical Design & Product Development
+
+![CATIA](https://img.shields.io/badge/CATIA-005386?style=flat-square)
+![Creo](https://img.shields.io/badge/PTC_Creo-0072CE?style=flat-square)
+![SolidWorks](https://img.shields.io/badge/SolidWorks-CB333B?style=flat-square)
+![CAD](https://img.shields.io/badge/CAD-566573?style=flat-square)
+
+- Mechanical Component Design
+- 3D CAD Modelling and Mechanical Assemblies
+- Engineering Drawings and GD&T
+- Design for Manufacturing (DFM)
+- Material Selection
+- Mechanical Mechanism Design
+- Engineering Change Management
+- Product Development and Validation
+
+## Aerospace Engineering & Flight Mechanics
+
+- Aerospace Structural Design
+- Aerostructures and Subsystem Integration
+- Flight Dynamics Simulation
+- Aerodynamic Drag Evaluation
+- Aerodynamic Braking Systems
+- Deployable Mechanical Mechanisms
+- Multidisciplinary Engineering Design
+- Concept Selection and Decision Matrices
+
+## Engineering Simulation & Multiphysics
+
+![ANSYS](https://img.shields.io/badge/ANSYS-FFB71B?style=flat-square&logoColor=black)
+![FEA](https://img.shields.io/badge/FEA-245A81?style=flat-square)
+![CFD](https://img.shields.io/badge/CFD-008CBA?style=flat-square)
+![Optimization](https://img.shields.io/badge/Structural_Optimization-007F73?style=flat-square)
+
+- Finite Element Analysis (FEA/FEM)
+- Computational Fluid Dynamics (CFD)
+- Structural Stress and Deformation Analysis
+- Modal and Vibration Analysis
+- Linear and Nonlinear Analysis
+- Aerodynamic Load Evaluation
+- CFD-to-FEA Load Transfer
+- Structural Optimization
+- Compliance Minimisation
+- Mass Reduction and Lightweight Design
+
+## Rotordynamics & Mechanical Vibrations
+
+- Shaft Design and Rotordynamic Analysis
+- Critical Speed Calculations
+- Natural Frequencies and Vibration Modes
+- Campbell Diagrams
+- Resonance Mitigation
+- Bearing Selection and Specification
+- Bearing Stiffness and Damping
+
+## Programming & Numerical Methods
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![MATLAB](https://img.shields.io/badge/MATLAB-ED8B00?style=flat-square)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+
+- Python
+- MATLAB
+- C Programming
+- SQL
+- Numerical Simulation
+- Engineering Calculation Tools
+- Data Processing and Postprocessing
+
+
 
