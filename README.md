@@ -1,3 +1,7 @@
+<a href="https://aztarub.github.io/Aztarub/">
+  <img src="https://img.shields.io/badge/VIEW_PORTFOLIO-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"
+       alt="View Engineering Portfolio">
+</a>
 
 <!-- ====================================== -->
 <!-- MECHANICAL ENGINEERING PORTFOLIO       -->
