@@ -12,7 +12,6 @@
 
 <hr>
 
-
 ---
 
 ## Project Overview
@@ -126,15 +125,233 @@ Project Scope: Detailed mechanical design and structural analysis are primarily 
 
 ## 02. Requirements & Success Criteria
 
-Define the functional requirements, technical
-specifications, design constraints, and
-measurable acceptance criteria.
+### Engineering Requirements
 
-| Requirement | Target | Verification |
-|-------------|--------|--------------|
-| Requirement 1 | TBD | TBD |
-| Requirement 2 | TBD | TBD |
-| Requirement 3 | TBD | TBD |
+The primary engineering requirement of the Xitle Aerodynamic Braking System was to develop a deployable mechanical structure capable of withstanding the aerodynamic loads generated during the rocket's ascent.
+
+To establish realistic structural design conditions, the project followed a sequential numerical approach involving **Flight Dynamics Simulation, Computational Fluid Dynamics (CFD), and Finite Element Analysis (FEA)**.
+
+### 1. Flight Dynamics Simulation
+
+A **one-degree-of-freedom (1-DOF) flight simulator** was developed to characterise the rocket's vertical ascent and determine the operating conditions of the aerodynamic braking system.
+
+The simulator incorporated the rocket's mass properties, motor thrust curve, aerodynamic drag coefficient, and altitude-dependent atmospheric conditions.
+
+
+<div align="center">
+  <img
+    src="assets/DiagramaFuerzasAscendente.png"
+    alt="Xitle Rocket - FBD"
+    width="650"
+  >
+  <p>
+    <sub>
+      <strong>Figure 3.</strong>
+      Xitle Rocket — Free Body Diagram at Lift-Off.
+    </sub>
+  </p>
+</div>
+
+
+
+**Main Requirements:**
+
+- Predict altitude, velocity, acceleration and Mach number throughout the ascent.
+- Account for atmospheric variations in temperature, pressure and density.
+- Incorporate the thrust curve of the *El Castigador* hybrid rocket motor.
+- Identify velocity regimes and relevant flight conditions for airbrake deployment.
+- Generate representative operating conditions for subsequent CFD simulations.
+
+The model employed numerical integration of the governing equations of motion, considering thrust, aerodynamic drag and gravity.
+
+
+<div align="center">
+  <img
+    src="assets/ModeloEuler.png"
+    alt="Xitle Rocket - Dynamics Model"
+    width="650"
+  >
+  <p>
+    <sub>
+      <strong>Figure 4.</strong>
+      Mathematica Model for Flight Dynamics.
+    </sub>
+  </p>
+</div>
+
+
+<div align="center">
+  <img
+    src="assets/1DOF.png"
+    alt="Xitle Rocket - Dynamics Behaviour"
+    width="650"
+  >
+  <p>
+    <sub>
+      <strong>Figure 5.</strong>
+      Xitle Flight Dynamics Behaviour.
+    </sub>
+  </p>
+</div>
+
+
+### 2. Computational Fluid Dynamics (CFD)
+
+CFD simulations were performed to determine the aerodynamic loads acting on the Xitle rocket, with no deployable braking surfaces, under representative flight conditions.
+
+The analysis used the rocket geometry, atmospheric properties and velocity conditions obtained from the flight dynamics simulator.
+
+**Main Requirements:**
+
+- Evaluate the baseline aerodynamic performance of the Xitle rocket in its standard configuration, prior to the deployment of any braking surfaces.
+- Define the aerodynamic requirements for the braking system, specifically quantifying the necessary increase in drag force to meet mission objectives.
+- Analyze pressure distributions and resulting aerodynamic forces acting on the vehicle using Computational Fluid Dynamics (CFD).
+- Identify the critical aerodynamic loading conditions that represent the most demanding structural cases for the braking system design.
+
+The braking system was evaluated within the Mach 0–0.8 operating range considered for its deployment.
+
+
+**Aerodynamic Characterisation**
+
+The aerodynamic behaviour of the Xitle rocket was evaluated using **ANSYS Fluent**, combining flight dynamics simulation results with Computational Fluid Dynamics (CFD) to determine the rocket's baseline drag force and drag coefficient.
+
+The analysis followed five main stages:
+
+1. **Flight Conditions:** Eight operating points were selected from the 1-DOF flight simulation, covering Mach 0.1–0.8, with corresponding atmospheric velocity, pressure and temperature.
+
+
+<div align="center">
+  <img
+    src="assets/TablaCondicionesAtmos.png"
+    alt="Xitle Rocket - Dynamics Conditions"
+    width="650"
+  >
+  <p>
+    <sub>
+      <strong>Figure 6.</strong>
+      Flight Conditons for CDF Analysis.
+    </sub>
+  </p>
+</div>
+
+2. **Computational Domain:** A cylindrical control volume was defined around the rocket, extending upstream and downstream to capture the external airflow and wake development.
+
+<div align="center">
+  <img
+    src="assets/Domain.png"
+    alt="Xitle Rocket - CFD Analysis Domain"
+    width="650"
+  >
+  <p>
+    <sub>
+      <strong>Figure 7.</strong>
+      CFD Analysis Domain.
+    </sub>
+  </p>
+</div>
+
+3. **Mesh Generation:** A tetrahedral mesh containing approximately 7.79 million elements was generated, incorporating local refinements around the rocket surfaces, nose, fins, boundary layer and wake region.
+
+<div align="center">
+  <img
+    src="assets/MeshXitleSAB.png"
+    alt="Xitle Rocket - Mesh SAB"
+    width="650"
+  >
+  <p>
+    <sub>
+      <strong>Figure 8.</strong>
+      Mesh Development for CFD Analysis.
+    </sub>
+  </p>
+</div>
+
+4. **CFD Simulation:** The simulations employed the **k–ω SST turbulence model**, ideal-gas density and Sutherland's viscosity model to account for compressibility, turbulence and atmospheric conditions.
+
+<div align="center">
+  <img
+    src="assets/VelCDFSAB.png"
+    alt="Xitle Rocket - CFDResults1"
+    width="650"
+  >
+  <p>
+    <sub>
+      <strong>Figure 8.</strong>
+      Velocity Contours Map for Xitle CDF Analysis.
+    </sub>
+  </p>
+</div>
+
+5. **Verification:** Mesh independence studies and numerical convergence assessments were performed to verify the reliability of the aerodynamic predictions.
+
+#### Key Results
+
+| Parameter | Result |
+|-----------|--------|
+| **Software** | ANSYS Fluent |
+| **Flight Regime** | Mach 0.1–0.8 |
+| **Simulated Cases** | 8 |
+| **Mesh Elements** | 7,794,089 |
+| **Turbulence Model** | k–ω SST |
+| **Maximum Calculated Drag** | 149.73 N at Mach 0.8 |
+| **Drag Coefficient Range** | 0.387–0.733 |
+
+#### Engineering Outcome
+
+The CFD simulations established the **baseline aerodynamic characteristics of the Xitle rocket**, providing drag force and drag coefficient predictions across the selected flight conditions.
+
+<div align="center">
+  <img
+    src="assets/AerodinamicsXitle.png"
+    alt="Xitle Rocket - Aero Behaviour"
+    width="650"
+  >
+  <p>
+    <sub>
+      <strong>Figure 8.</strong>
+      Aerodynamical Xitle Rocket Behaviour.
+    </sub>
+  </p>
+</div>
+
+These results served as the reference for subsequent evaluations of the additional aerodynamic loads generated by the deployable braking system.
+
+
+
+
+### 3. Structural Design and Verification
+
+The deployable braking surfaces were designed to withstand the aerodynamic loads obtained from CFD simulations.
+
+Finite Element Analysis was used to evaluate the structural response under the selected critical loading conditions.
+
+**Main Requirements:**
+
+- Develop a mechanically feasible braking surface geometry.
+- Support aerodynamic forces generated during deployment.
+- Evaluate structural deformation and stress under critical loading conditions.
+- Reduce structural mass through optimisation while maintaining adequate mechanical performance.
+- Verify the optimised geometry under the evaluated design loads.
+
+### Success Criteria
+
+| Engineering Stage | Success Criterion | Verification Method |
+|-------------------|-------------------|---------------------|
+| **Flight Dynamics** | Characterise the rocket's ascent and identify relevant velocity regimes | 1-DOF Numerical Simulation |
+| **Atmospheric Modelling** | Account for altitude-dependent atmospheric conditions | Atmospheric Models |
+| **Aerodynamic Analysis** | Determine additional drag and critical aerodynamic loads | CFD Simulation |
+| **Deployment Configuration** | Establish a feasible bilateral deployment arrangement | Mechanical Design |
+| **Structural Integrity** | Demonstrate adequate resistance under critical aerodynamic loads | Static FEA |
+| **Structural Optimisation** | Minimise structural mass while maintaining satisfactory mechanical performance | Optimisation and FEA |
+| **Apogee Control** | Support a target apogee reduction of 300 m | Flight Dynamics and Aerodynamic Assessment |
+
+### Achieved Design Results
+
+The numerical and structural analyses supported the selection of a **bilateral braking configuration with a 350 mm deployment length**.
+
+Structural optimisation achieved a **54% mass reduction** relative to the original design, with a maximum calculated deformation of **8.14 µm** under the evaluated loading conditions.
+
+These results support the numerical feasibility of the proposed structural design. The target apogee reduction of 300 m remains a design objective rather than an experimentally verified flight result.
 
 ---
 
