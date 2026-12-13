@@ -1,15 +1,17 @@
-
 <div align="center">
 
-# Xitle Rocket Braking System
+<h1>Xitle Rocket Braking System</h1>
 
-### Aerospace Design | CFD | FEM | Structural Optimisation
+<h3>Aerospace Design | CFD | FEM | Structural Optimisation</h3>
 
-![Project Cover](assets/SistemaFrenadoAerodinámicoDesplegable.png)
+<img src="assets/SistemaFrenadoAerodinámicoDesplegable.png" alt="Xitle Aerodynamic Braking System" width="100%">
 
-**Tools:** Flight Simulation, CFD, FEM, Structural Optimization
+<p><strong>Tools:</strong> Flight Simulation | CFD | FEM | Structural Optimisation</p>
 
 </div>
+
+<hr>
+
 
 ---
 
