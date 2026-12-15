@@ -851,7 +851,7 @@ further development.
 
 The complete thesis documents the flight dynamics simulation, CFD analysis, mechanical design, structural verification, and optimisation of the Xitle Aerodynamic Braking System.
 
-📄 **[Read the Full Engineering Thesis](docs/Xitle_Thesis.pdf)**
+📄 **[Read the Full Engineering Thesis](documents/Xitle_AirBrake_Thesis.pdf)**
 
 ---
 
