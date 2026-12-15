@@ -855,8 +855,4 @@ The complete thesis documents the flight dynamics simulation, CFD analysis, mech
 
 ---
 
-<div align="center">
-
-[![Back to Portfolio](https://img.shields.io/badge/BACK_TO_PORTFOLIO-2563EB?style=for-the-badge&logo=github&logoColor=white)](../../README.md)
-
 </div>

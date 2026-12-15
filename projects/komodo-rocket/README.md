@@ -30,8 +30,4 @@
 
 <p><strong>Technical documentation coming soon.</strong></p>
 
-<a href="../../README.md">
-    <img src="https://img.shields.io/badge/BACK_TO_PORTFOLIO-2563EB?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Back to Portfolio">
-  </a>
-
 </div>
