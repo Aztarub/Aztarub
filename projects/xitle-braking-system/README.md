@@ -415,145 +415,443 @@ The energy dissipation analysis and preliminary technical specifications establi
 Together, these requirements provided the engineering basis for evaluating alternative concepts and selecting a feasible mechanical configuration in the subsequent design stages.
 
 
-
-### 3. Structural Design and Verification
-
-The deployable braking surfaces were designed to withstand the aerodynamic loads obtained from CFD simulations.
-
-Finite Element Analysis was used to evaluate the structural response under the selected critical loading conditions.
-
-**Main Requirements:**
-
-- Develop a mechanically feasible braking surface geometry.
-- Support aerodynamic forces generated during deployment.
-- Evaluate structural deformation and stress under critical loading conditions.
-- Reduce structural mass through optimisation while maintaining adequate mechanical performance.
-- Verify the optimised geometry under the evaluated design loads.
-
-### Success Criteria
-
-| Engineering Stage | Success Criterion | Verification Method |
-|-------------------|-------------------|---------------------|
-| **Flight Dynamics** | Characterise the rocket's ascent and identify relevant velocity regimes | 1-DOF Numerical Simulation |
-| **Atmospheric Modelling** | Account for altitude-dependent atmospheric conditions | Atmospheric Models |
-| **Aerodynamic Analysis** | Determine additional drag and critical aerodynamic loads | CFD Simulation |
-| **Deployment Configuration** | Establish a feasible bilateral deployment arrangement | Mechanical Design |
-| **Structural Integrity** | Demonstrate adequate resistance under critical aerodynamic loads | Static FEA |
-| **Structural Optimisation** | Minimise structural mass while maintaining satisfactory mechanical performance | Optimisation and FEA |
-| **Apogee Control** | Support a target apogee reduction of 300 m | Flight Dynamics and Aerodynamic Assessment |
-
-### Achieved Design Results
-
-The numerical and structural analyses supported the selection of a **bilateral braking configuration with a 350 mm deployment length**.
-
-Structural optimisation achieved a **54% mass reduction** relative to the original design, with a maximum calculated deformation of **8.14 µm** under the evaluated loading conditions.
-
-These results support the numerical feasibility of the proposed structural design. The target apogee reduction of 300 m remains a design objective rather than an experimentally verified flight result.
-
 ---
 
 ## 03. Research & Concept Development
 
 ### Technical Background
 
-Present the relevant engineering principles,
-mathematical foundations, technical references,
-or existing solutions.
+Following the definition of the aerodynamic and structural requirements, a conceptual design study was conducted to identify a feasible deployment mechanism for the Xitle Aerodynamic Braking System.
+
+The design process focused on developing a lightweight, reliable and mechanically simple system capable of increasing aerodynamic drag while maintaining compatibility with the rocket's fuselage.
+
+A structured concept evaluation methodology was adopted, using a **pairwise comparison matrix** to establish the relative importance of the design criteria, followed by a **weighted decision matrix** to select the most suitable configuration.
 
 ### Concept Development
 
-Describe alternative solutions or technical
-approaches considered, where applicable.
+Three mechanical configurations were proposed and evaluated.
+
+#### 1. Three-Blade Configuration
+
+The **Three-Blade Concept** consists of three rotating aerodynamic surfaces distributed uniformly around the rocket's fuselage.
+
+<div align="center">
+
+<img src="assets/CHojas.png" alt="Three-Blade Airbrake Concept" width="650">
+
+<p><sub><strong>Figure 11.</strong> Three-Blade Concept.</sub></p>
+
+</div>
+
+A centrally mounted motor drives a gear mechanism to rotate the three surfaces simultaneously, providing controlled deployment through a symmetrical arrangement.
+
+**Main Characteristics:**
+- Three rotating aerodynamic surfaces.
+- Central motor-driven gear mechanism.
+- Angular deployment around individual pivots.
+- Symmetrical distribution around the fuselage.
+
+#### 2. Bilateral Configuration
+
+The **Bilateral Concept** incorporates two flat aerodynamic surfaces that extend linearly from opposite sides of the rocket.
+
+<div align="center">
+
+<img src="assets/CBilatera.png" alt="Bilateral Airbrake Concept" width="650">
+
+<p><sub><strong>Figure 12.</strong> Bilateral Concept.</sub></p>
+
+</div>
+
+Deployment is achieved through a **rack-and-pinion mechanism**, driven by a single motor connected directly to the central pinion.
+
+Each surface is guided by linear rails to maintain controlled movement and restrict unwanted degrees of freedom.
+
+**Main Characteristics:**
+- Two opposing aerodynamic braking surfaces.
+- Linear deployment using a rack-and-pinion mechanism.
+- Single motor driving both surfaces simultaneously.
+- Guided linear movement.
+- Symmetrical increase in the rocket's cross-sectional area.
+
+#### 3. Umbrella Configuration
+
+The **Umbrella Concept** consists of four deployable surfaces arranged around the rocket's fuselage.
+
+<div align="center">
+
+<img src="assets/CSombrilla.png" alt="Umbrella Airbrake Concept" width="650">
+
+<p><sub><strong>Figure 12.</strong> Umbrella Concept.</sub></p>
+
+</div>
+
+A centrally mounted lead screw drives a translating nut connected to the braking surfaces through mechanical linkages.
+
+The linear motion of the nut is converted into the deployment of the aerodynamic surfaces.
+
+**Main Characteristics:**
+- Four deployable aerodynamic surfaces.
+- Motor-driven lead screw mechanism.
+- Mechanical linkages for simultaneous deployment.
+- Centralised actuation arrangement.
 
 ### Concept Selection
 
-Explain the engineering criteria and
-reasoning supporting the selected approach.
+A **weighted decision matrix** was developed to compare the three configurations against the established engineering requirements.
+
+The evaluation considered nine criteria:
+
+1. Weight
+2. Cost
+3. Size
+4. Number of Components
+5. Actuation Speed
+6. Ease of Manufacturing
+7. Ease of Assembly
+8. Serviceability
+9. Fuselage Independence
+
+Each criterion was assigned a weighting factor based on a pairwise comparison analysis.
+
+The concepts were subsequently rated on a **0–5 scale**, where 0 represented an unsuitable solution and 5 represented an excellent solution.
+
+#### Weighted Decision Matrix Results
+
+| Concept | Weighted Score | Result |
+|---------|----------------|--------|
+| **Three-Blade** | 3.97 / 5 | Alternative |
+| **Bilateral** | **4.19 / 5** | **Selected** |
+| **Umbrella** | 2.97 / 5 | Alternative |
+
+#### Selected Concept: Bilateral Configuration
+
+The **Bilateral Configuration** achieved the highest weighted score and was selected for further mechanical development.
+
+Its selection was supported by:
+
+- **Mechanical Simplicity:** A single rack-and-pinion mechanism drives both braking surfaces.
+- **Synchronised Deployment:** Both surfaces extend simultaneously.
+- **Aerodynamic Symmetry:** Opposing deployment maintains a symmetrical increase in cross-sectional area.
+- **Guided Motion:** Linear rails restrict unwanted movement during operation.
+- **Design Feasibility:** The configuration provides a practical basis for mechanical integration and subsequent structural analysis.
+
+### Engineering Outcome
+
+The concept development process resulted in the selection of a **bilateral rack-and-pinion aerodynamic braking system**, establishing the mechanical architecture for the next design stages.
+
+The selected configuration provided the foundation for detailed braking surface design, aerodynamic evaluation, structural verification and optimisation.
 
 ---
 
 ## 04. Solution Architecture & Planning
 
-Describe the architecture of the proposed
-solution and the relationships between its
-main components or technical elements.
+### System Architecture
 
-Depending on the project, this may include:
+Following the selection of the **Bilateral Configuration**, the system architecture was developed around a synchronised rack-and-pinion mechanism capable of deploying two aerodynamic braking surfaces from opposite sides of the Xitle rocket.
 
-- Mechanical system architecture
-- Mathematical or computational models
-- Numerical analysis strategy
-- Software architecture
-- Development tools and technologies
-- Project resources and constraints
+The braking system was designed as a self-contained mechanical assembly located below the rocket's avionics bay, allowing its deployment to be controlled by the flight computer.
+
+The architecture was divided into two main elements:
+
+1. **Actuation System:** Commercial components responsible for generating and transmitting the required mechanical movement.
+2. **Mechanical Structure:** Custom-designed components supporting the braking surfaces, guiding their displacement and integrating the mechanism into the rocket.
+
+### 1. Aerodynamic Configuration
+
+The initial design stage focused on defining the deployment distance required to generate sufficient aerodynamic drag.
+
+Three configurations were proposed and evaluated using Computational Fluid Dynamics (CFD).
+
+| Deployment Distance | Increase in Cross-Sectional Area |
+|---------------------|----------------------------------|
+| **30 mm** | 27% |
+| **35 mm** | 32% |
+| **40 mm** | 37% |
+
+The simulations were performed under the critical aerodynamic conditions identified during the flight dynamics analysis.
+
+The **35 mm deployment configuration** was selected after achieving a calculated total drag force of approximately **239 N**, close to the preliminary target of 250 N.
+
+This configuration provided the geometric basis for the subsequent mechanical design.
+
+### 2. Mechanical System Architecture
+
+The selected mechanical arrangement incorporates a single actuator connected to a central pinion, which drives two opposing racks.
+
+Each rack is attached to a deployable aerodynamic surface and guided by a linear rail to constrain its motion.
+
+**Main Components:**
+
+| Component | Function |
+|-----------|----------|
+| **Servomotor** | Provides the rotational input required for deployment |
+| **Pinion Gear** | Converts motor rotation into linear rack motion |
+| **Two Racks** | Transmit motion to the opposing braking surfaces |
+| **Linear Guides** | Constrain movement and support the sliding assemblies |
+| **Braking Surfaces** | Increase aerodynamic drag during deployment |
+| **Guide Support Plate** | Supports and positions the linear guide assemblies |
+| **Housing** | Integrates and protects the mechanical components |
+| **Motor Shaft and Coupling** | Transmit torque from the servomotor to the pinion |
+
+The arrangement allows **simultaneous and symmetrical deployment** of both braking surfaces using a single rotational input.
+
+### 3. Actuation and Commercial Components
+
+Commercial components were selected to establish a feasible and practical actuation system.
+
+The selected components included:
+
+- **DSSERVO DS3235 servomotor** for controlled rotational actuation.
+- **Servocity 4010 servo coupling** for torque transmission.
+- **GLOB ACT 54-tooth gear** as the basis for the pinion mechanism.
+- **HIWIN MGW12H linear guides** for guiding and supporting the deployed surfaces.
+
+The rack-and-pinion mechanism was designed around a **module of 0.8 and a 20° pressure angle**, providing geometric compatibility between the pinion and racks.
+
+The use of commercial actuation and guidance components reduced the need for custom development of these elements.
+
+### 4. Material Selection
+
+Material selection focused on achieving adequate mechanical stiffness, low mass, manufacturability and commercial availability.
+
+The selection methodology considered material properties and the stiffness-to-density relationship, using the Ashby material selection approach.
+
+Two aluminium alloys were selected for the mechanical architecture:
+
+| Material | Main Application |
+|----------|------------------|
+| **Aluminium 6061-T6** | Braking surfaces, gear shaft and housing |
+| **Aluminium 3003** | Racks and linear guide support plate |
+
+The use of aluminium alloys provided a practical balance between mechanical performance and weight requirements.
+
+### Engineering Outcome
+
+The architecture development established a feasible **bilateral rack-and-pinion deployment system**, combining commercial actuation components with custom-designed mechanical structures.
+
+This configuration provided the basis for CAD development, geometric integration and aerodynamic and structural evaluation.
 
 ---
 
 ## 05. Development & Implementation
 
-Document the technical execution of the project.
+### Mechanical Design and CAD Development
 
-Include relevant material such as:
+The mechanical development stage focused on translating the selected bilateral concept into a detailed CAD assembly.
 
-- Mechanical design and CAD models
-- Engineering calculations
-- Numerical simulations
-- Software implementation
-- Algorithms and programming
-- Prototypes and manufacturing
-- Experimental procedures
+The design process addressed the geometric constraints imposed by the Xitle rocket's fuselage, the arrangement of commercial components and the mechanical interfaces required for synchronised deployment.
+
+The main components developed were:
+
+### 1. Deployable Braking Surfaces
+
+The braking surfaces were designed to fit within the rocket's available cross-sectional envelope when retracted.
+
+Initial sketches explored different arrangements of the linear guide carriages and braking surfaces.
+
+The geometry was subsequently refined to maximise the available deployment distance while maintaining the required internal space for the guidance mechanism.
+
+**Design Considerations:**
+
+- Integration within the 164 mm rocket fuselage diameter.
+- Symmetrical deployment of two opposing surfaces.
+- Compatibility with the HIWIN MGW12H linear guide carriages.
+- Adequate clearance between moving components.
+- Geometric continuity between the two braking surfaces.
+
+The resulting CAD geometry established the primary structural components subjected to aerodynamic loading.
+
+### 2. Rack-and-Pinion Mechanism
+
+The rack-and-pinion transmission was developed to convert the servomotor's rotational movement into the linear displacement of the braking surfaces.
+
+The gear geometry was defined using the selected commercial pinion as a reference.
+
+#### Gear Parameters
+
+| Parameter | Pinion | Rack |
+|-----------|--------|------|
+| **Number of Teeth** | 54 | 22 |
+| **Module** | 0.8 | 0.8 |
+| **Pressure Angle** | 20° | 20° |
+| **Pinion Outside Diameter** | 44.95 mm | — |
+
+Two racks were positioned on opposite sides of the pinion to produce simultaneous movement in opposite directions.
+
+The racks were designed to connect the braking surfaces to their corresponding linear guide carriages.
+
+### 3. Linear Guide Support Plate
+
+A dedicated support plate was developed to secure the linear guide rails and maintain their relative position within the assembly.
+
+The design incorporated:
+
+- Mounting holes compatible with the MGW12H guide rails.
+- M4 threaded connections.
+- Mounting interfaces for the system housing.
+- Triangular cut-outs to reduce structural mass.
+- Rounded transitions to reduce local stress concentrations.
+
+The support was designed for manufacture from a **6.35 mm (0.25 in) aluminium plate**.
+
+This component provides the structural interface between the guidance system and the main housing.
+
+### 4. Gear Shaft
+
+A dedicated shaft was designed to connect the servo coupling to the central pinion.
+
+The shaft geometry incorporated the required interfaces for rotational motion transmission and mechanical assembly.
+
+The component was designed to be compatible with the selected servomotor coupling and pinion.
+
+### 5. Housing Design
+
+The housing was developed to integrate the mechanical system into the Xitle rocket.
+
+Its geometry was based on the rocket's fuselage dimensions and the arrangement of the actuation and guidance components.
+
+**Main Design Features:**
+
+- Cylindrical structure compatible with the rocket fuselage.
+- Internal support for the linear guide mounting plate.
+- Central opening for the servomotor shaft.
+- Mounting interfaces for the servomotor.
+- Openings allowing movement of the braking surfaces.
+- Mechanical interfaces for installation within the rocket.
+
+The housing incorporated mounting features to secure the assembly and maintain the position of the main mechanical components.
+
+### 6. Aerodynamic Design Verification
+
+Following the initial geometric definition, CFD simulations were performed to evaluate the aerodynamic performance of the deployed braking system.
+
+The simulations considered the modified rocket geometry under the operating conditions established by the flight dynamics analysis.
+
+Local mesh refinements were applied around the deployed surfaces to capture flow disturbances and wake development.
+
+#### CFD Results — Selected 35 mm Configuration
+
+| Mach Number | Baseline Drag [N] | Drag with Airbrake [N] | Drag Increase |
+|-------------|-------------------|------------------------|---------------|
+| 0.8 | 149.73 | 239.28 | 59.81% |
+| 0.7 | 109.73 | 173.97 | 58.54% |
+| 0.6 | 78.02 | 118.11 | 51.38% |
+| 0.5 | 53.56 | 91.69 | 71.19% |
+| 0.4 | 34.69 | 51.07 | 47.22% |
+| 0.3 | 20.92 | 28.33 | 35.42% |
+| 0.2 | 10.22 | 13.52 | 32.25% |
+| 0.1 | 3.09 | 3.47 | 12.13% |
+
+The results demonstrated an increase in aerodynamic drag across the evaluated Mach range.
+
+At Mach 0.8, the deployed system generated approximately **89.55 N of additional drag** compared with the rocket's original configuration.
+
+### 7. Energy Dissipation Assessment
+
+The CFD results were subsequently incorporated into the energy dissipation analysis to evaluate the braking effect over the rocket's unpowered ascent.
+
+The resisting work was calculated by numerically integrating the force acting against the rocket's motion over the corresponding travelled distance.
+
+For the selected 35 mm configuration, the analysis yielded:
+
+| Parameter | Calculated Result |
+|-----------|-------------------|
+| **Total Resisting Work** | -1.357 MJ |
+| **Increase Relative to the Design Objective** | 8.12% |
+| **Selected Deployment Distance** | 35 mm |
+| **Maximum Evaluated Drag** | 239.28 N |
+| **Maximum Evaluated Drag Increase** | 59.81% |
+
+The calculated resisting work exceeded the established energy dissipation objective, supporting the selection of the 35 mm configuration for further development.
+
+### 8. Structural Loading Conditions
+
+The aerodynamic loads obtained from the CFD analysis were used to establish the structural loading conditions for the deployable braking surfaces.
+
+The critical aerodynamic case was identified at **Mach 0.8**, resulting in an estimated load of:
+
+- **45 N per deployed braking surface.**
+- **90 N combined aerodynamic load.**
+
+These loads provided the starting point for subsequent Finite Element Analysis (FEA), focusing on the structural response of the braking surfaces and their mechanical interfaces.
 
 ### Technical Evidence
 
-Include relevant figures, diagrams, code,
-and engineering explanations.
+The following engineering evidence documents the development process:
+
+- CAD models of the deployed braking surfaces.
+- Rack-and-pinion mechanism configurations.
+- Linear guide support plate and gear shaft designs.
+- Housing assembly and sectional views.
+- CFD velocity contours and flow visualisations.
+- Aerodynamic drag comparisons before and after deployment.
+- Energy dissipation calculations and structural loading conditions.
+
+### Engineering Outcome
+
+The development stage produced a detailed CAD architecture for a **bilateral aerodynamic braking system with synchronised rack-and-pinion deployment**.
+
+The selected 35 mm configuration generated a calculated **59.81% increase in aerodynamic drag at Mach 0.8**, while the energy dissipation analysis supported its ability to meet the preliminary braking objective.
+
+The resulting mechanical assembly and aerodynamic loading conditions established the foundation for subsequent structural analysis, design optimisation and verification.
 
 ---
+
 
 ## 06. Testing, Verification & Refinement
 
 ### Verification Strategy
-
+<!--
 Explain how the solution was evaluated
 against its requirements.
-
+-->
 ### Results
-
+<!--
 Present engineering results, analytical
 comparisons, experimental observations,
 or software testing outcomes.
-
+-->
 ### Design Refinement
-
+<!--
 Document modifications, limitations, and
 improvements when applicable.
-
+-->
 ---
 
 ## 07. Documentation & Delivery
 
 ### Final Deliverables
-
+<!--
 Describe the final outputs of the project.
-
+-->
 ### Engineering Conclusions
-
+<!--
 Summarise the main technical findings and
 the extent to which project requirements
 were satisfied.
-
+-->
 ### Limitations & Future Work
-
+<!--
 Identify any technical limitations,
 assumptions, or opportunities for
 further development.
+-->
+---
+
+### Project Documentation
 
 ---
 
 ## References
 
-List the relevant technical literature,
-standards, papers, and supporting sources.
+[1] Aztatzi Rubio, I. *Structural and Mechanical Design of the Aerodynamic Braking System Implemented in the Xitle Rocket*. Bachelor's Thesis in Mechanical Engineering, Universidad Nacional Autónoma de México (UNAM).
+
+### Technical Documentation
+
+The complete thesis documents the flight dynamics simulation, CFD analysis, mechanical design, structural verification, and optimisation of the Xitle Aerodynamic Braking System.
+
+📄 **[Read the Full Engineering Thesis](docs/Xitle_Thesis.pdf)**
 
 ---
 
