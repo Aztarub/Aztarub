@@ -98,7 +98,7 @@ documentation, methodology, and engineering results.
 </a>
 <h3>01. Xitle Rocket Braking System</h3>
 <p><strong>Aerospace Design | CFD | FEM | Structural Optimisation</strong></p>
-<p>Mechanical design and structural optimisation of a deployable aerodynamic braking system, integrating flight dynamics simulation, CFD analysis, and structural verification.</p>
+<p>Mechanical design and structural optimisation of a deployable aerodynamic braking system for the Xitle rocket, integrating flight dynamics simulation, CFD analysis, and structural verification.</p>
 <a href="projects/xitle-braking-system/">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View Project">
 </a>
@@ -124,7 +124,7 @@ documentation, methodology, and engineering results.
 </a>
 <h3>03. Insurgente Rocket</h3>
 <p><strong>Aerospace Engineering | Rocket Development</strong></p>
-<p>Engineering project focused on the development of an experimental rocket, including aerospace system design and technical evaluation.</p>
+<p>Development of a high-power experimental rocket, integrating solid propulsion, CFD-based aerodynamic optimisation, structural FEA, composite manufacturing, and flight dynamics simulation to achieve a 3 km target apogee.</p>
 <a href="projects/insurgente-rocket/">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View Project">
 </a>
