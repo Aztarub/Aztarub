@@ -31,7 +31,10 @@
 <p><strong>Technical documentation coming soon.</strong></p>
 
 <a href="https://aztarub.github.io/Aztarub/">
-  <img src="https://img.shields.io/badge/BACK_TO_PORTFOLIO-2563EB?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Back to Portfolio">
+  <img src="https://img.shields.io/badge/VIEW_PORTFOLIO-2563EB?style=for-the-badge&logo=googlechrome&logoColor=white"
+       alt="Back to Portfolio">
 </a>
 
 </div>
+
+
