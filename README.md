@@ -136,7 +136,7 @@ documentation, methodology, and engineering results.
 </a>
 <h3>04. Komodo Rocket</h3>
 <p><strong>Aerospace Engineering | Rocket Development</strong></p>
-<p>Experimental rocketry project involving mechanical engineering applications and multidisciplinary aerospace development.</p>
+<p>Development of Propulsión UNAM's first generation of experimental rockets, integrating solid propulsion, lightweight structures, flight computers, and parachute recovery systems.</p>
 <a href="projects/komodo-rocket/">
 <img src="https://img.shields.io/badge/VIEW_PROJECT-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="View Project">
 </a>

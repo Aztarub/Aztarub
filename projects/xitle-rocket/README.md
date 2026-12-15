@@ -1,27 +1,34 @@
-
 <div align="center">
 
-# 🚧 Project Under Construction
+<h1>🚧 Project Under Construction</h1>
 
-### Xitle Rocket | Work in Progress
+<h3> Xitle Rocket | Work in Progress</h3>
 
-![Status](https://img.shields.io/badge/STATUS-DOCUMENTATION_IN_PROGRESS-F59E0B?style=for-the-badge)
+<img src="https://img.shields.io/badge/STATUS-DOCUMENTATION_IN_PROGRESS-F59E0B?style=for-the-badge" alt="Documentation in Progress">
 
 </div>
 
----
+<hr>
 
-## Project Overview
+<h2>Project Overview</h2>
 
-This project is part of my **Mechanical Engineering Portfolio**.
+<p>
+  This project is part of my
+  <strong>Mechanical Engineering Portfolio</strong>.
+</p>
 
-The technical documentation is currently under development and will be progressively updated to include the engineering methodology, design process, numerical analyses, and project outcomes.
+<p>
+  The technical documentation is currently under development
+  and will be progressively updated to include the engineering
+  methodology, design process, numerical analyses, and
+  project outcomes.
+</p>
 
----
+<hr>
 
 <div align="center">
 
-**Technical documentation coming soon.**
+<p><strong>Technical documentation coming soon.</strong></p>
 
 <a href="../../README.md">
   <img src="https://img.shields.io/badge/BACK_TO_PORTFOLIO-2563EB?style=for-the-badge&logo=github&logoColor=white" alt="Back to Portfolio">
