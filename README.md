@@ -191,11 +191,78 @@ documentation, methodology, and engineering results.
 ---
 
 
+<!-- ====================================== -->
+<!-- CERTIFICATIONS                         -->
+<!-- ====================================== -->
+
+# 🏅 Certifications & Professional Development
+
+<table>
+
+  <tr>
+    <th align="left">Institution</th>
+    <th align="left">Certification / Course</th>
+    <th align="center">Year</th>
+    <th align="center">Status</th>
+  </tr>
+
+   <tr>
+    <td><strong>Coursera</strong></td>
+    <td>Intro to Siemens NX: Engineering Essentials and Part Design</td>
+    <td align="center">—</td>
+    <td align="center">In Progress</td>
+  </tr>
+
+  <tr>
+    <td><strong>Grupo SSC</strong></td>
+    <td>ANSYS Mechanical: Nonlinear Analysis</td>
+    <td align="center">—</td>
+    <td align="center">In Progress</td>
+  </tr>
+
+  <tr>
+    <td><strong>Grupo SSC</strong></td>
+    <td>Introduction to ANSYS Mechanical: Linear Analysis</td>
+    <td align="center">2026</td>
+    <td align="center">Completed</td>
+  </tr>
+
+  <tr>
+    <td><strong>Grupo SSC</strong></td>
+    <td>Introduction to ANSYS Fluent</td>
+    <td align="center">2026</td>
+    <td align="center">Completed</td>
+  </tr>
+
+  <tr>
+    <td><strong>Harvard University</strong></td>
+    <td>CS50's Introduction to Computer Science</td>
+    <td align="center">2026</td>
+    <td align="center">Completed</td>
+  </tr>
+
+  <tr>
+    <td><strong>Santander Open Academy</strong></td>
+    <td>Microsoft Power BI</td>
+    <td align="center">2025</td>
+    <td align="center">Completed</td>
+  </tr>
+
+  <tr>
+    <td><strong>Lean Six Sigma</strong></td>
+    <td>Yellow Belt</td>
+    <td align="center">2024</td>
+    <td align="center">Completed</td>
+  </tr>
+</table>
+
+
+
 # 🛠️ Engineering Skills & Technologies
 
 ## Mechanical Design & Product Development
 
-![CATIA](https://img.shields.io/badge/CATIA-005386?style=flat-square)
+![Siemens NX](https://img.shields.io/badge/Siemens_NX-005386?style=flat-square)
 ![Creo](https://img.shields.io/badge/PTC_Creo-0072CE?style=flat-square)
 ![SolidWorks](https://img.shields.io/badge/SolidWorks-CB333B?style=flat-square)
 ![CAD](https://img.shields.io/badge/CAD-566573?style=flat-square)
