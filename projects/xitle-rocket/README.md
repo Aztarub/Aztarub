@@ -30,6 +30,14 @@
 
 <p><strong>Technical documentation coming soon.</strong></p>
 
+</div>
+
+<hr>
+
+<div align="center">
+
 <h3><a href="https://aztarub.github.io/Aztarub/">Back to Portafolio</a></h3>
 
 </div>
+
+<hr>

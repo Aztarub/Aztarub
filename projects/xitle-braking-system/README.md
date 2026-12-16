@@ -854,5 +854,12 @@ The complete thesis documents the flight dynamics simulation, CFD analysis, mech
 📄 **[Read the Full Engineering Thesis](documents/Xitle_AirBrake_Thesis.pdf)**
 
 ---
+<div align="center">
+
+<h3><a href="https://aztarub.github.io/Aztarub/">Back to Portafolio</a></h3>
+
+</div>
+
+<hr>
 
 </div>
