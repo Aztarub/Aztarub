@@ -12,6 +12,10 @@
 
   <h1>Isaac Aztatzi Rubio 👋</h1>
 
+  <a href="projects/xitle-braking-system/">
+<img src="assets/projects/Profile.png" width="400" height="400" alt="Xitle Rocket Braking System">
+</a>
+
   <h2>Mechanical Engineering Portfolio (in progress 🔨⛏️🪚)</h2>
 
   <p>
