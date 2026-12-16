@@ -26,7 +26,7 @@
   </p>
 
   <p>
-    A collection of engineering projects focused on
+    A collection of my engineering projects focused on
     mechanical design, numerical simulation,
     aerospace systems, and software development.
   </p>
