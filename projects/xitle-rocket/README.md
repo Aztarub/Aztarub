@@ -10,6 +10,20 @@
 
 <hr>
 
+<div align="center">
+  <img
+    src="assets/PosterXitle.png"
+    alt="Xitle Rocket - Poster"
+    width="650"
+  >
+  <p>
+    <sub>
+      <strong>Figure 1.</strong>
+      Poster for the Xitle rocket project.
+    </sub>
+  </p>
+</div>
+
 <h2>Project Overview</h2>
 
 <p>
@@ -31,6 +45,11 @@
 <p><strong>Technical documentation coming soon.</strong></p>
 
 </div>
+
+## References
+
+
+📄 **[Read the project report for IREC 2023](documents/Team_63_PTR.pdf)**
 
 <hr>
 

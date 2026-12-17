@@ -10,6 +10,20 @@
 
 <hr>
 
+<div align="center">
+  <img
+    src="assets/Poster.png"
+    alt="Insurgente Rocket - Poster"
+    width="650"
+  >
+  <p>
+    <sub>
+      <strong>Figure 1.</strong>
+      Poster for the Insurgente rocket project.
+    </sub>
+  </p>
+</div>
+
 <h2>Project Overview</h2>
 
 <p>
@@ -31,6 +45,11 @@
 <p><strong>Technical documentation coming soon.</strong></p>
 
 </div>
+
+## References
+
+
+📄 **[Read the project report for LASC 2022](documents/37_PropulsionUNAM.pdf)**
 
 <hr>
 
