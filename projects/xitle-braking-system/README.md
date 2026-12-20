@@ -593,40 +593,43 @@ The selected airbrake geometry was evaluated using a three-dimensional computati
 
 Local mesh refinements were applied around the nose cone and deployed braking surfaces to improve the spatial resolution in regions where significant changes in velocity and aerodynamic behaviour were expected.
 
-<h4 align="center">General Mesh Specifications</h4>
+<div align="center">
 
-<table align="center">
-  <thead>
-    <tr>
-      <th align="center">Parameter</th>
-      <th align="center">Units</th>
-      <th align="center">Value</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>General Element Size</td>
-      <td align="center">m</td>
-      <td align="center">0.3</td>
-    </tr>
-    <tr>
-      <td>Nodes</td>
-      <td align="center">—</td>
-      <td align="center">4,294,751</td>
-    </tr>
-    <tr>
-      <td>Elements</td>
-      <td align="center">—</td>
-      <td align="center">15,186,341</td>
-    </tr>
-    <tr>
-      <td>Meshing Method</td>
-      <td align="center">—</td>
-      <td align="center">Tetrahedral</td>
-    </tr>
-  </tbody>
-</table>
+  <h4>General Mesh Specifications</h4>
 
+  <table>
+    <thead>
+      <tr>
+        <th align="center">Parameter</th>
+        <th align="center">Units</th>
+        <th align="center">Value</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>General Element Size</td>
+        <td align="center">m</td>
+        <td align="center">0.3</td>
+      </tr>
+      <tr>
+        <td>Nodes</td>
+        <td align="center">—</td>
+        <td align="center">4,294,751</td>
+      </tr>
+      <tr>
+        <td>Elements</td>
+        <td align="center">—</td>
+        <td align="center">15,186,341</td>
+      </tr>
+      <tr>
+        <td>Meshing Method</td>
+        <td align="center">—</td>
+        <td align="center">Tetrahedral</td>
+      </tr>
+    </tbody>
+  </table>
+
+</div>
 
 <div align="center">
 
