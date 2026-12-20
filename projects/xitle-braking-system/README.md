@@ -812,15 +812,41 @@ The selected components included:
 - **GLOB ACT 54-tooth gear** as the basis for the pinion mechanism.
 - **HIWIN MGW12H linear guides** for guiding and supporting the deployed surfaces.
 
+<div align="center">
+
+<img src="assets/ComertialComponents.png" alt="Xitle AB Comercial components" width="650">
+
+<p><sub><strong>Figure 21.</strong>Main commercial components selected for the Xitle airbrake actuation system: DS3235 servo motor, 25T shaft coupler, 54-tooth spur gear and MGW linear guide.</sub></p>
+
+</div>
+
 The rack-and-pinion mechanism was designed around a **module of 0.8 and a 20° pressure angle**, providing geometric compatibility between the pinion and racks.
 
 The use of commercial actuation and guidance components reduced the need for custom development of these elements.
 
 ### 4. Material Selection
 
-Material selection focused on achieving adequate mechanical stiffness, low mass, manufacturability and commercial availability.
+Material selection followed Ashby's methodology, aiming to minimise the weight of the deployed airbrake surfaces while maintaining sufficient structural stiffness. The surfaces were modelled as cantilever beams, using the performance index **E¹ᐟ²/ρ** to evaluate stiffness-to-weight efficiency.
 
-The selection methodology considered material properties and the stiffness-to-density relationship, using the Ashby material selection approach.
+Ashby material charts identified metals, ceramics and fibre-reinforced composites as potential candidates. Ceramics were excluded due to brittleness, while CFRP and GFRP were considered less practical because of their manufacturing complexity.
+
+<div align="center">
+
+<img src="assets/Ashby1.png" alt="Ashby plot 1" width="650">
+
+<p><sub><strong>Figure 22.</strong>Young’s modulus (E) versus density (ρ), showing the distribution of material properties grouped by material class. Adapted from Ashby (2011).</sub></p>
+
+</div>
+
+Aluminium alloys were ultimately selected over magnesium alloys due to their favourable balance of low density, mechanical performance, cost and machinability, supporting a lightweight and manufacturable airbrake design.
+
+<div align="center">
+
+<img src="assets/Ashby2.png" alt="Ashby plot 2" width="650">
+
+<p><sub><strong>Figure 23.</strong>Young’s modulus ranges across different material families. Adapted from Ashby (2011).</sub></p>
+
+</div>
 
 Two aluminium alloys were selected for the mechanical architecture:
 
@@ -833,7 +859,7 @@ The use of aluminium alloys provided a practical balance between mechanical perf
 
 ### Engineering Outcome
 
-The architecture development established a feasible **bilateral rack-and-pinion deployment system**, combining commercial actuation components with custom-designed mechanical structures.
+The architecture development established a feasible bilateral rack-and-pinion deployment system, combining commercial actuation components with custom-designed mechanical structures.
 
 This configuration provided the basis for CAD development, geometric integration and aerodynamic and structural evaluation.
 
