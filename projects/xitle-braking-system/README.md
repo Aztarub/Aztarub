@@ -654,8 +654,6 @@ CFD simulations were performed to evaluate the flow behaviour around the rocket 
 
 The resulting velocity contours and vector fields were used to examine the influence of the airbrake on the surrounding airflow, including local flow acceleration, deceleration and changes in flow direction.
 
-</div>
-
 <div align="center">
 
 <img src="assets/CFDVel1.png" alt="Xitle AB Velocity 1" width="650">
@@ -664,15 +662,11 @@ The resulting velocity contours and vector fields were used to examine the influ
 
 </div>
 
-</div>
-
 <div align="center">
 
 <img src="assets/CFDVel2.png" alt="Xitle AB Velocity 2" width="650">
 
 <p><sub><strong>Figure 17.</strong> Velocity distribution around the Xitle rocket body</sub></p>
-
-</div>
 
 </div>
 
