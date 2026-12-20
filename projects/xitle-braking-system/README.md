@@ -550,6 +550,14 @@ The selected configuration provided the foundation for detailed braking surface 
 
 Following the selection of the **Bilateral Configuration**, the system architecture was developed around a synchronised rack-and-pinion mechanism capable of deploying two aerodynamic braking surfaces from opposite sides of the Xitle rocket.
 
+<div align="center">
+
+<img src="assets/XitleAirbrake.png" alt="Airbrake Xitle" width="650">
+
+<p><sub><strong>Figure 13.</strong> Airbrake integration into Xitle rocket.</sub></p>
+
+</div>
+
 The braking system was designed as a self-contained mechanical assembly located below the rocket's avionics bay, allowing its deployment to be controlled by the flight computer.
 
 The architecture was divided into two main elements:
@@ -558,6 +566,8 @@ The architecture was divided into two main elements:
 2. **Mechanical Structure:** Custom-designed components supporting the braking surfaces, guiding their displacement and integrating the mechanism into the rocket.
 
 ### 1. Aerodynamic Configuration
+
+#### 1.1. Deployment Geometry and Initial Design Evaluation
 
 The initial design stage focused on defining the deployment distance required to generate sufficient aerodynamic drag.
 
@@ -571,9 +581,207 @@ Three configurations were proposed and evaluated using Computational Fluid Dynam
 
 The simulations were performed under the critical aerodynamic conditions identified during the flight dynamics analysis.
 
-The **35 mm deployment configuration** was selected after achieving a calculated total drag force of approximately **239 N**, close to the preliminary target of 250 N.
+The 35 mm configuration was selected as the basis for subsequent development. At Mach 0.8, it generated a calculated total drag force of 239.28 N, compared with 149.73 N for the original vehicle configuration.
 
-This configuration provided the geometric basis for the subsequent mechanical design.
+This represented a 59.81% increase in aerodynamic drag.
+
+However, maximum drag force alone was not sufficient to validate the design. The configuration also needed to generate the required braking work throughout the operational flight envelope.
+
+#### 1.2. CFD Mesh Generation
+
+The selected airbrake geometry was evaluated using a three-dimensional computational domain and an unstructured tetrahedral mesh.
+
+Local mesh refinements were applied around the nose cone and deployed braking surfaces to improve the spatial resolution in regions where significant changes in velocity and aerodynamic behaviour were expected.
+
+<h4 align="center">General Mesh Specifications</h4>
+
+<table align="center">
+  <thead>
+    <tr>
+      <th align="center">Parameter</th>
+      <th align="center">Units</th>
+      <th align="center">Value</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>General Element Size</td>
+      <td align="center">m</td>
+      <td align="center">0.3</td>
+    </tr>
+    <tr>
+      <td>Nodes</td>
+      <td align="center">—</td>
+      <td align="center">4,294,751</td>
+    </tr>
+    <tr>
+      <td>Elements</td>
+      <td align="center">—</td>
+      <td align="center">15,186,341</td>
+    </tr>
+    <tr>
+      <td>Meshing Method</td>
+      <td align="center">—</td>
+      <td align="center">Tetrahedral</td>
+    </tr>
+  </tbody>
+</table>
+
+
+<div align="center">
+
+<img src="assets/XitleABGen.png" alt="Xitle AB GEN" width="650">
+
+<p><sub><strong>Figure 14.</strong> CFD analysis mesh overview</sub></p>
+
+</div>
+
+<div align="center">
+
+<img src="assets/MeshAB.png" alt="Xitle AB SPEC" width="650">
+
+<p><sub><strong>Figure 15.</strong> Mesh around Airbrake section</sub></p>
+
+</div>
+
+The local refinement strategy was intended to provide greater mesh resolution in geometrically complex regions without requiring the same element density throughout the entire computational domain.
+
+
+
+#### 1.3. Velocity Field Analysis
+
+CFD simulations were performed to evaluate the flow behaviour around the rocket and the deployed braking surfaces.
+
+The resulting velocity contours and vector fields were used to examine the influence of the airbrake on the surrounding airflow, including local flow acceleration, deceleration and changes in flow direction.
+
+</div>
+
+<div align="center">
+
+<img src="assets/CFDVel1.png" alt="Xitle AB Velocity 1" width="650">
+
+<p><sub><strong>Figure 16.</strong> Velocity distribution across the complete computational domain</sub></p>
+
+</div>
+
+</div>
+
+<div align="center">
+
+<img src="assets/CFDVel2.png" alt="Xitle AB Velocity 2" width="650">
+
+<p><sub><strong>Figure 17.</strong> Velocity distribution around the Xitle rocket body</sub></p>
+
+</div>
+
+</div>
+
+<div align="center">
+
+<img src="assets/CFDVel3.png" alt="Xitle AB Velocity 3" width="650">
+
+<p><sub><strong>Figure 18.</strong> Local velocity distribution around the deployed bilateral airbrake.</sub></p>
+
+</div>
+
+The CFD results provided the aerodynamic force data required to evaluate the airbrake over the selected flight conditions.
+
+#### 1.4. Operating Conditions Along the Flight Trajectory
+
+To assess whether the selected geometry could provide the required braking work, additional simulations were conducted over a wider operating range, from Mach 0.8 to Mach 0.1.
+
+Instead of applying the same atmospheric conditions to every simulation, the operating parameters were adjusted according to the estimated flight trajectory.
+
+For each Mach number, the corresponding flight velocity, altitude, atmospheric density, pressure and temperature were established.
+
+The evaluation considered the distance travelled by the rocket while the airbrake was deployed.
+
+This approach allowed the aerodynamic forces to be assessed under changing flight conditions rather than relying exclusively on the maximum-speed case.
+
+**Selected CFD operating conditions:**
+
+| Mach | Velocity (m/s) | Altitude (m) | Air Density (kg/m³) |
+|:---:|---:|---:|---:|
+| 0.8 | 249.3 | 6,504.6 | 0.5203 |
+| 0.7 | 215.8 | 7,083.5 | 0.4886 |
+| 0.6 | 183.2 | 7,590.1 | 0.4621 |
+| 0.5 | 151.5 | 8,020.7 | 0.4405 |
+| 0.4 | 120.3 | 8,373.7 | 0.4234 |
+| 0.3 | 89.8 | 8,648.6 | 0.4104 |
+| 0.2 | 59.6 | 8,843.6 | 0.4014 |
+| 0.1 | 29.7 | 8,960.9 | 0.3960 |
+
+These values represent the adjusted flight conditions used in the aerodynamic braking analysis.
+
+#### 1.5. Drag Coefficient and Aerodynamic Force Assessment
+
+Once the operating conditions were established, the aerodynamic performance of the 35 mm configuration was evaluated across the defined Mach range.
+
+The drag coefficient and resulting aerodynamic force were compared against those of the original rocket, without the deployed airbrake.
+
+**CFD results — 35 mm deployment configuration:**
+
+| Mach | Drag Coefficient (Cd) | Original Drag (N) | Airbrake Deployed (N) | Drag Increase |
+|:---:|---:|---:|---:|---:|
+| 0.8 | 0.4651 | 149.73 | 239.28 | **59.81%** |
+| 0.7 | 0.4806 | 109.73 | 173.97 | 58.54% |
+| 0.6 | 0.4780 | 78.02 | 118.11 | 51.38% |
+| 0.5 | 0.5706 | 53.56 | 91.69 | 71.19% |
+| 0.4 | 0.5238 | 34.69 | 51.07 | 47.22% |
+| 0.3 | 0.5387 | 20.92 | 28.33 | 35.42% |
+| 0.2 | 0.5958 | 10.22 | 13.52 | 32.25% |
+| 0.1 | 0.6226 | 3.09 | 3.47 | 12.13% |
+
+*Drag forces are presented as positive magnitudes for comparison; the original analysis reports their signed values in the direction opposite to flight.*
+
+The results demonstrate that the deployed braking surfaces increased the aerodynamic resistance throughout the analysed operating range.
+
+<div align="center">
+
+<img src="assets/AerodynamicPerfor.png" alt="Xitle AB Performance" width="650">
+
+<p><sub><strong>Figure 19.</strong> Drag force behaviour before and after the implementation of the aerodynamic brake (AB) as a function of Mach number, within the operating range.</sub></p>
+
+</div>
+
+The drag increase was not constant with Mach number, reflecting the changing aerodynamic behaviour of the configuration.
+
+At the critical Mach 0.8 condition, the increase from 149.73 N to 239.28 N demonstrates the effectiveness of the selected geometry in generating additional aerodynamic resistance.
+
+
+#### 1.6. Aerodynamic Braking Work
+
+Although the force increase at Mach 0.8 provided a useful reference, the design objective was ultimately based on the total mechanical work generated by aerodynamic drag along the braking trajectory.
+
+The braking work can be expressed as:
+
+**W = ∫ Fd · ds**
+
+where:
+
+- **W:** Aerodynamic work (J)
+- **Fd:** Drag force acting along the trajectory (N)
+- **ds:** Differential distance travelled (m)
+
+Since aerodynamic drag acts opposite to the rocket's direction of motion, the resulting work is negative under the adopted sign convention.
+
+The integrated CFD force results for the selected 35 mm deployment configuration yielded:
+
+**Calculated aerodynamic braking work: −1.357 × 10⁶ J**
+
+This corresponds to approximately **1.357 MJ of braking-work magnitude**, exceeding the preliminary design objective by **8.12%**.
+
+<div align="center">
+
+<img src="assets/AeroWorkAB.png" alt="Xitle AB Work behaviour" width="650">
+
+<p><sub><strong>Figure 20.</strong> Comparison of aerodynamic drag work calculated from CFD results, without the airbrake (red) and with the airbrake deployed (green).</sub></p>
+
+</div>
+
+The analysis therefore demonstrated that the selected airbrake geometry could provide the calculated braking work required by the design, based on the simulated conditions.
+
+It is important to distinguish this result from a verified reduction in apogee: the calculated braking work establishes aerodynamic performance, while the resulting trajectory change requires the corresponding flight-dynamics evaluation.
 
 ### 2. Mechanical System Architecture
 
