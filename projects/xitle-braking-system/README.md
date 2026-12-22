@@ -844,7 +844,7 @@ Aluminium alloys were ultimately selected over magnesium alloys due to their fav
 
 <img src="assets/Ashby2.png" alt="Ashby plot 2" width="650">
 
-<p><sub><strong>Figure 23.</strong>Young’s modulus ranges across different material families. Adapted from Ashby (2011).</sub></p>
+<p><sub><strong>Figure 23.</strong>Young’s modulus ranges across different material families. Adapted from Ashby (2011).  </sub></p>
 
 </div>
 
@@ -881,6 +881,22 @@ The braking surfaces were designed to fit within the rocket's available cross-se
 
 Initial sketches explored different arrangements of the linear guide carriages and braking surfaces.
 
+<div align="center">
+
+<img src="assets/ConceptDevelop.png" alt="Concept Development" width="650">
+
+<p><sub><strong>Figure 24.</strong>Deployed-surface concept development, showing its evolution from the initial folded and deployed sketches to the final version, provious to CAD.</sub></p>
+
+</div>
+
+<div align="center">
+
+<img src="assets/ConceptCAD.png" alt="Ashby plot 2" width="650">
+
+<p><sub><strong>Figure 25.</strong>CAD formalisation of the Xitle airbrake surfaces.</sub></p>
+
+</div>
+
 The geometry was subsequently refined to maximise the available deployment distance while maintaining the required internal space for the guidance mechanism.
 
 **Design Considerations:**
@@ -908,9 +924,15 @@ The gear geometry was defined using the selected commercial pinion as a referenc
 | **Pressure Angle** | 20° | 20° |
 | **Pinion Outside Diameter** | 44.95 mm | — |
 
-Two racks were positioned on opposite sides of the pinion to produce simultaneous movement in opposite directions.
+<div align="center">
 
-The racks were designed to connect the braking surfaces to their corresponding linear guide carriages.
+<img src="assets/RackAndPinion.png" alt="Rack and Pinion" width="650">
+
+<p><sub><strong>Figure 26.</strong>Rack-and-pinion mechanism configurations and rack locations.</sub></p>
+
+</div>
+
+Two racks were positioned on opposite sides of the pinion to produce simultaneous movement in opposite directions.The racks were designed to connect the braking surfaces to their corresponding linear guide carriages.
 
 ### 3. Linear Guide Support Plate
 
