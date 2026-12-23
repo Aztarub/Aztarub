@@ -946,6 +946,14 @@ The design incorporated:
 - Triangular cut-outs to reduce structural mass.
 - Rounded transitions to reduce local stress concentrations.
 
+<div align="center">
+
+<img src="assets/LinearSupport.png" alt="Linear Guide Support" width="650">
+
+<p><sub><strong>Figure 27.</strong>Integration of the MGW12H linear guides, braking surfaces and structural support plate within the rocket fuselage cross-section.</sub></p>
+
+</div>
+
 The support was designed for manufacture from a **6.35 mm (0.25 in) aluminium plate**.
 
 This component provides the structural interface between the guidance system and the main housing.
@@ -955,6 +963,14 @@ This component provides the structural interface between the guidance system and
 A dedicated shaft was designed to connect the servo coupling to the central pinion.
 
 The shaft geometry incorporated the required interfaces for rotational motion transmission and mechanical assembly.
+
+<div align="center">
+
+<img src="assets/LinearSupport.png" alt="Linear Guide Support" width="650">
+
+<p><sub><strong>Figure 27.</strong>PENDIENTE</sub></p>
+
+</div>
 
 The component was designed to be compatible with the selected servomotor coupling and pinion.
 
