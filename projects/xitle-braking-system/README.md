@@ -966,9 +966,9 @@ The shaft geometry incorporated the required interfaces for rotational motion tr
 
 <div align="center">
 
-<img src="assets/LinearSupport.png" alt="Linear Guide Support" width="650">
+<img src="assets/ShaftPinion.png" alt="Shaft Pinion" width="650">
 
-<p><sub><strong>Figure 27.</strong>PENDIENTE</sub></p>
+<p><sub><strong>Figure 28.</strong>Drive shaft designed to transmit the servo motor's rotational motion to the pinion gear.</sub></p>
 
 </div>
 
