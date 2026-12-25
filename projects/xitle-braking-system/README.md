@@ -718,7 +718,7 @@ The drag coefficient and resulting aerodynamic force were compared against those
 
 **CFD results — 35 mm deployment configuration:**
 
-| Mach | Drag Coefficient (Cd) | Original Drag (N) | Airbrake Deployed (N) | Drag Increase |
+| Mach | Drag Coefficient (Cd) | Original Drag (N) | Drag with Airbrake d (N) | Drag Increase |
 |:---:|---:|---:|---:|---:|
 | 0.8 | 0.4651 | 149.73 | 239.28 | **59.81%** |
 | 0.7 | 0.4806 | 109.73 | 173.97 | 58.54% |
@@ -980,6 +980,14 @@ The housing was developed to integrate the mechanical system into the Xitle rock
 
 Its geometry was based on the rocket's fuselage dimensions and the arrangement of the actuation and guidance components.
 
+<div align="center">
+
+<img src="assets/HousingAirbrake.png" alt="Housing" width="650">
+
+<p><sub><strong>Figure 29.</strong>Sectional perspective view of the Xitle airbrake housing.</sub></p>
+
+</div>
+
 **Main Design Features:**
 
 - Cylindrical structure compatible with the rocket fuselage.
@@ -991,52 +999,17 @@ Its geometry was based on the rocket's fuselage dimensions and the arrangement o
 
 The housing incorporated mounting features to secure the assembly and maintain the position of the main mechanical components.
 
-### 6. Aerodynamic Design Verification
-
-Following the initial geometric definition, CFD simulations were performed to evaluate the aerodynamic performance of the deployed braking system.
-
-The simulations considered the modified rocket geometry under the operating conditions established by the flight dynamics analysis.
-
-Local mesh refinements were applied around the deployed surfaces to capture flow disturbances and wake development.
-
-#### CFD Results — Selected 35 mm Configuration
-
-| Mach Number | Baseline Drag [N] | Drag with Airbrake [N] | Drag Increase |
-|-------------|-------------------|------------------------|---------------|
-| 0.8 | 149.73 | 239.28 | 59.81% |
-| 0.7 | 109.73 | 173.97 | 58.54% |
-| 0.6 | 78.02 | 118.11 | 51.38% |
-| 0.5 | 53.56 | 91.69 | 71.19% |
-| 0.4 | 34.69 | 51.07 | 47.22% |
-| 0.3 | 20.92 | 28.33 | 35.42% |
-| 0.2 | 10.22 | 13.52 | 32.25% |
-| 0.1 | 3.09 | 3.47 | 12.13% |
-
-The results demonstrated an increase in aerodynamic drag across the evaluated Mach range.
-
-At Mach 0.8, the deployed system generated approximately **89.55 N of additional drag** compared with the rocket's original configuration.
-
-### 7. Energy Dissipation Assessment
-
-The CFD results were subsequently incorporated into the energy dissipation analysis to evaluate the braking effect over the rocket's unpowered ascent.
-
-The resisting work was calculated by numerically integrating the force acting against the rocket's motion over the corresponding travelled distance.
-
-For the selected 35 mm configuration, the analysis yielded:
-
-| Parameter | Calculated Result |
-|-----------|-------------------|
-| **Total Resisting Work** | -1.357 MJ |
-| **Increase Relative to the Design Objective** | 8.12% |
-| **Selected Deployment Distance** | 35 mm |
-| **Maximum Evaluated Drag** | 239.28 N |
-| **Maximum Evaluated Drag Increase** | 59.81% |
-
-The calculated resisting work exceeded the established energy dissipation objective, supporting the selection of the 35 mm configuration for further development.
-
 ### 8. Structural Loading Conditions
 
 The aerodynamic loads obtained from the CFD analysis were used to establish the structural loading conditions for the deployable braking surfaces.
+
+<div align="center">
+
+<img src="assets/AeroCargas.png" alt="Aerodynamic loads" width="650">
+
+<p><sub><strong>Figure 30.</strong>Pressure distribution on the surface perpendicular to the airflow, with the airbrake deployed to 35 mm..</sub></p>
+
+</div>
 
 The critical aerodynamic case was identified at **Mach 0.8**, resulting in an estimated load of:
 
