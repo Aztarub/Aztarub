@@ -6,7 +6,7 @@
 
 <img src="assets/SistemaFrenadoAerodinámicoDesplegable.png" alt="Xitle Aerodynamic Braking System" width="100%">
 
-<p><strong>Tools:</strong> Flight Simulation | CFD | FEM | Structural Optimisation</p>
+<p><strong>Tools:</strong> Flight Simulation | CFD | FEM | Structural Optimization</p>
 
 </div>
 
