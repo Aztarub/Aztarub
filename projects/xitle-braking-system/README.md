@@ -999,24 +999,175 @@ Its geometry was based on the rocket's fuselage dimensions and the arrangement o
 
 The housing incorporated mounting features to secure the assembly and maintain the position of the main mechanical components.
 
-### 8. Structural Loading Conditions
+### 8. Structural Loading Conditions and Optimization
 
-The aerodynamic loads obtained from the CFD analysis were used to establish the structural loading conditions for the deployable braking surfaces.
+The aerodynamic pressure distributions obtained from CFD were transferred to a static Finite Element Analysis (FEA) to evaluate the structural integrity of the deployed airbrake surfaces.
+
+#### 8.1 Aerodynamic Load Validation
+
+The critical operating condition was identified at Mach 0.8, with the airbrake deployed to **35 mm**. The estimated aerodynamic loads were:
+
+- 45 N per deployed braking surface.
+- 90 N combined aerodynamic load.
+
+The CFD-derived pressure field was mapped onto the windward surface of a single braking panel, preserving the non-uniform aerodynamic loading distribution.
 
 <div align="center">
 
-<img src="assets/AeroCargas.png" alt="Aerodynamic loads" width="650">
+<img src="assets/AeroCargas.png" alt="Aerodynamic pressure distribution" width="650">
 
-<p><sub><strong>Figure 30.</strong>Pressure distribution on the surface perpendicular to the airflow, with the airbrake deployed to 35 mm..</sub></p>
+<p><sub><strong>Figure 30.</strong> CFD-derived pressure distribution on the windward face of one braking surface at 35 mm deployment.</sub></p>
 
 </div>
 
-The critical aerodynamic case was identified at **Mach 0.8**, resulting in an estimated load of:
+A static structural model was developed in ANSYS Mechanical, using a tetrahedral mesh with local refinements around the mounting holes, curved surfaces and high-stress regions.
 
-- **45 N per deployed braking surface.**
-- **90 N combined aerodynamic load.**
+<div align="center">
 
-These loads provided the starting point for subsequent Finite Element Analysis (FEA), focusing on the structural response of the braking surfaces and their mechanical interfaces.
+<img src="assets/DeployedAB.png" alt="CAE CAD Airbrake" width="650">
+
+<p><sub><strong>Figure 31.</strong> Deployed airbrake surface showing (left) the CAD model with the aerodynamic pressure application area highlighted in green and mounting holes in red, and (right) the corresponding finite element mesh with local refinement around the mounting regions.</sub></p>
+
+</div>
+
+The internal faces of the four M3 mounting holes were constrained to represent the connection between the braking panel and the MGW12H linear-guide carriage.
+
+<div align="center">
+
+<img src="assets/CAEAribrake.png" alt="CAE Setup" width="650">
+
+<p><sub><strong>Figure 32.</strong> Structural boundary conditions for the deployed airbrake surface, showing the CFD-derived aerodynamic pressure distribution applied to the wetted area and the fixed supports defined at the four M3 mounting holes for finite element analysis (FEA).</sub></p>
+
+</div>
+
+A mesh convergence study was performed to assess the sensitivity of the maximum von Mises stress to mesh refinement.
+
+The initial structural analysis yielded:
+
+- Maximum total deformation: 1.52 µm.
+- Maximum von Mises stress: 13.51 MPa.
+- Reported factor of safety: greater than 10.
+
+<div align="center">
+
+<img src="assets/Deformation.png" alt="Deformation" width="650">
+
+<p><sub><strong>Figure 33.</strong> Airbrake deployed surface total deformation under critical loads.</sub></p>
+
+</div>
+
+The highest stress concentrations were located near the mounting holes, while the largest displacement occurred towards the exposed edge of the braking surface.
+
+<div align="center">
+
+<img src="assets/VonMissesDeployed.png" alt="Von Misses Stress" width="650">
+
+<p><sub><strong>Figure 34.</strong> von Mises stress distribution on the deployed airbrake surface, showing top and bottom views under CFD-derived aerodynamic loading, with maximum stress concentrations located around the mounting holes.</sub></p>
+
+</div>
+
+#### 8.2 Structural Topology Optimization
+
+Following the initial structural validation, a topology optimization study was conducted using the ANSYS Structural Optimization module.
+
+The objective was to reduce structural mass while maximizing stiffness, formulated as the minimization of structural compliance.
+
+A density-based optimization method was adopted, with the following parameters:
+
+| Parameter | Value |
+|:---|:---|
+| Optimization method | Density-based |
+| Objective | Minimize compliance |
+| Response constraint | Mass |
+| Target mass retention | 40% |
+| Maximum iterations | 500 |
+| Minimum normalized density | 0.001 |
+| Convergence tolerance | 0.10% |
+| Penalization factor | 3 |
+
+The mounting holes and designated structural interfaces were excluded from material removal to preserve mechanical integration.
+
+The optimization results identified material regions contributing most effectively to structural stiffness and areas suitable for weight reduction.
+
+<div align="center">
+
+<img src="assets/TopoOptiResultsKeep.png" alt="Optimization Keep" width="650">
+
+<p><sub><strong>Figure 35.</strong> Topology optimization results, illustrating the regions identified for material removal and the primary load-bearing regions retained (in green) to preserve structural stiffness.</sub></p>
+
+</div>
+
+<div align="center">
+
+<img src="assets/TopoOptiResRemove.png" alt="Optimization Remove" width="650">
+
+<p><sub><strong>Figure 36.</strong> Topology optimization results, showing the retained structural material (gray) and the primary regions identified for material removal (red), corresponding to 60% mass retention.</sub></p>
+
+</div>
+
+
+#### 8.3 Geometry Refinement and Structural Validation
+
+The topology optimization results were translated into a manufacturable CAD geometry by introducing **curved internal reinforcement paths and material-removal pockets**.
+
+<div align="center">
+
+<img src="assets/OptiResult.png" alt="Optimization Result" width="650">
+
+<p><sub><strong>Figure 37.</strong> Structural reinforcement ribs defined along the maximum stiffness paths (highlighted in green), with regions designated for material removal (highlighted in red) based on topology optimization results.</sub></p>
+
+</div>
+
+The redesigned panel incorporated four 3 mm-wide reinforcement ribs, with minimum corner radii of 6.35 mm. A nominal wall thickness of 3 mm was maintained in the defined structural regions, while a minimum thickness of 2.15 mm was used near the mounting holes.
+
+These modifications sought to reduce unnecessary material while preserving the primary load paths and mechanical interfaces.
+
+<div align="center">
+
+<img src="assets/CADResult.png" alt="CAD Result" width="650">
+
+<p><sub><strong>Figure 38.</strong> Final CAD geometry (bottom perspective) of the optimized braking surface, featuring internal reinforcement ribs, material-removal pockets and preserved mounting interfaces.</sub></p>
+
+</div>
+
+The optimized design was subsequently re-evaluated through static FEA using the same aerodynamic loading conditions and mounting constraints.
+
+<div align="center">
+
+<img src="assets/MeshOpti.png" alt="CAD Result" width="650">
+
+<p><sub><strong>Figure 39.</strong> Top and bottom views of the optimized airbrake surface finite element mesh, showing local refinement around the mounting holes and the mesh configuration selected following the convergence study.</sub></p>
+
+</div>
+
+A second mesh convergence study was performed to assess the numerical stability of the structural results.
+
+The optimized geometry exhibited increased maximum deformation and local stress relative to the initial design, reflecting the structural trade-offs associated with material removal.
+
+| Structural parameter | Initial design | Optimized design |
+|:---|---:|---:|
+| Maximum deformation | 1.52 µm | 8.148 µm |
+| Maximum von Mises stress | 13.51 MPa | 17.450 MPa |
+
+Nevertheless, the analysis demonstrated that the redesigned panel maintained a low absolute deformation and provided a basis for further mechanical evaluation.
+
+<div align="center">
+
+<img src="assets/DefOpti.png" alt="Deformation Opti Result" width="650">
+
+<p><sub><strong>Figure 40.</strong>Total deformation distribution of the optimized airbrake surface under critical loads, showing top and bottom views with a maximum displacement of 8.148 µm at the exposed edge.</sub></p>
+
+</div>
+
+<div align="center">
+
+<img src="assets/VMOpti.png" alt="VM Opti Result" width="650">
+
+<p><sub><strong>Figure 41.</strong>von Mises stress distribution of the optimized airbrake surface under CFD-derived aerodynamic loading, showing top and bottom views with a maximum equivalent stress of 17.45 MPa concentrated around the mounting holes.</sub></p>
+
+</div>
+
+The combined CFD, FEA and topology optimization workflow supported the development of a lightweight braking surface, integrating aerodynamic performance, structural response and manufacturing considerations.
 
 ### Technical Evidence
 
